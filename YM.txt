@@ -1,8 +1,4016 @@
-anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?security=tls&sni=images.ctfassets.net&fp=chrome&alpn=http%2F1.1&insecure=1&allowInsecure=1&type=tcp&headerType=none#%E6%98%9F%E9%93%BE%E5%8A%A0%E9%80%9F%E5%99%A8sdf65h46wr.df6h451rh.xin
-anytls://2902c46c8493@er8u54dh.df6h451rh.xin:443?security=tls&sni=px.ads.linkedin.com&fp=chrome&alpn=http%2F1.1&insecure=1&allowInsecure=1&type=tcp&headerType=none#%E6%98%9F%E9%93%BE%E5%8A%A0%E9%80%9F%E5%99%A8er8u54dh.df6h451rh.xin
-anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?security=tls&sni=docs.microsoft.com&fp=chrome&alpn=http%2F1.1&insecure=1&allowInsecure=1&type=tcp&headerType=none#%E6%98%9F%E9%93%BE%E5%8A%A0%E9%80%9F%E5%99%A8rtifgjdr.df6h451rh.xin
-anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?security=tls&sni=images.ctfassets.net&fp=chrome&alpn=http%2F1.1&insecure=1&allowInsecure=1&type=tcp&headerType=none#%E5%9D%9A%E6%9E%9C%E5%8A%A0%E9%80%9F%E5%99%A8sdf65h46wr.df6h451rh.xin
-anytls://0324fbc29561@mfjh645drfj1dr6j5.df6h451rh.xin:443?security=tls&sni=px.ads.linkedin.com&fp=chrome&alpn=http%2F1.1&insecure=1&allowInsecure=1&type=tcp&headerType=none#%E5%9D%9A%E6%9E%9C%E5%8A%A0%E9%80%9F%E5%99%A8mfjh645drfj1dr6j5.df6h451rh.xin
-anytls://2902c46c8493@er8u54dh.df6h451rh.xin:443?security=tls&sni=px.ads.linkedin.com&fp=chrome&alpn=http%2F1.1&insecure=1&allowInsecure=1&type=tcp&headerType=none#%E5%9D%9A%E6%9E%9C%E5%8A%A0%E9%80%9F%E5%99%A8er8u54dh.df6h451rh.xin
-anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?security=tls&sni=images.ctfassets.net&fp=chrome&alpn=http%2F1.1&insecure=1&allowInsecure=1&pcs=23AAF84520D01981420AA024E8264921BA0546A1385D0F4211644DE4DD278B1D&type=tcp&headerType=none#%E7%8C%8E%E8%B1%B9%E5%8A%A0%E9%80%9F%E5%99%A8sdf65h46wr.df6h451rh.xin
-anytls://0324fbc29561@a54ge.df6h451rh.xin:443?security=tls&sni=docs.microsoft.com&fp=chrome&alpn=http%2F1.1&insecure=1&allowInsecure=1&pcs=AD6DEE9A48755BB10F5E9228B048959FB0A0B0C4002455CF52C3DB6C0920C39F&type=tcp&headerType=none#%E7%8C%8E%E8%B1%B9%E5%8A%A0%E9%80%9F%E5%99%A8a54ge.df6h451rh.xin
+dns:
+  enable: true
+  nameserver:
+    - 119.29.29.29
+    - 223.5.5.5
+  nameserver-policy:
+    ChinaClassical,Apple,SteamCN,geosite:cn:
+      - tls://1.12.12.12
+      - 223.5.5.5
+  fallback:
+    - 8.8.8.8
+    - 1.1.1.1
+    - tls://dns.google:853
+    - tls://1.0.0.1:853
+proxies:
+  - name: 🇸🇬 1-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 95e07c5f-e7f7-485b-aa35-9e279ec8b316
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 2-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 9fb3d8cd-76d2-4291-8061-765be56d5b92
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 3-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: cd1baa7d-f389-4223-b3a1-b5ee9337d6c1
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 4-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: a8b0de90-0078-4d5c-b9d3-209cda8a854a
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 5-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: d6cad560-2573-4bbe-ac89-a4c4ff8709cb
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 6-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: e43168df-dfa5-49ab-bc99-53e509bf465c
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 7-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4b269a4f-41d6-478a-be82-376161381167
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 8-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: fb200683-d7ca-4b97-8c32-0a858d0edda2
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 9-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 82653f63-d30a-4404-b5b4-a3896d9482f7
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 10-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 875a9b5f-f5f9-41e4-8e8f-8e8c03c19567
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 11-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 275858e0-bdf1-4116-bbab-11a9c5604c7a
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 12-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 00d7e8e3-3775-4b40-a43b-1ce8b9a49dfd
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 13-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 617c4102-fd42-4c4e-aa96-7523aa027ccf
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 14-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: bb40d961-c74e-4d5d-a420-cbee943a24c3
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 15-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 16ace05c-75fa-4b72-9a46-dab21f39e4d2
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 16-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: d4b4df1d-318c-4aec-bd9b-869696d0ea38
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 17-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 88c6bb2e-6c1b-4243-92a2-cb6b2f8ff0a3
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 18-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 6bd1c22c-864c-4e8a-bd5c-8fac1e1aea11
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 19-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 6f054f52-7a26-4732-83bd-2d9f37da4353
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 20-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: f5984198-0997-4e02-a66c-45998e2fdd66
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 21-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: c9854c3e-7836-4efa-97ff-38d8579cfb1e
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 22-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 7af510bd-54ef-4209-8436-f90b597b1ec1
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 23-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4de3c818-8363-4238-82f1-8e84ecc00566
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 24-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 6ea70b5a-89c5-4c68-a6f3-07380087019c
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 25-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: b2b249d4-1b01-4a9c-b89d-90c0db3ce65a
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 26-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 7cf306cb-764d-42d3-aec8-14b1beb911b0
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 27-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 45efc1d9-29c2-46ce-a32a-93863e7d84ae
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 28-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 3150ef4c-de85-42bb-b77e-717bf546c481
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 29-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 7edd9a1d-5e19-408b-90d7-c3d9d0baaa53
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 30-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 1b07524d-997a-47f1-a3bd-1b0e1dd57514
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 31-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 554565b9-4ae8-4552-a376-c21c0730834f
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 32-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: b7338c60-2184-4632-9c14-e07c7184a565
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 33-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 33068647-ad3c-42a5-99f1-caf867e6a96c
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 34-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 01a0f476-8cef-460d-9f0a-1b7b4a145173
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 35-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 307f97b4-cff9-48ca-8a45-7ba6a4898d8c
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 36-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: bb5cff6e-702f-4145-9802-7ea3530a3f1d
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 37-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: c0a2a41c-efef-429e-96dc-c18edec18858
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 38-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4c76bc07-88df-434c-a14e-b931e954f9a6
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 39-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: d49d3e98-6dce-4b2b-8305-44228ad152f8
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 40-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 3f76193d-134c-4464-8064-7db481336c2b
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 41-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: c4e8b42a-580c-4a94-abba-5d0ca6d90fdf
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 42-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 477c7a77-c6f1-4297-9eaa-81d39cc5f753
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 43-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4033ee3b-e57b-4667-9ea2-07d164b945e0
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 44-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 406641b0-5be3-40fa-b3e6-4d2e85a197aa
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 45-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: dedcfc46-7f2f-4b9e-a593-f41b8e92053c
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 46-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: b9ebc540-b397-4198-ab0e-50523ae002e1
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 47-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 003c7234-8c40-4adb-bcb8-adbdd121dc5a
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 48-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 9a7b46b4-0e46-4362-bf74-401d35ade1ad
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 49-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: a6984507-119e-4e26-b84f-fec54bdd5400
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 50-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: eff5508a-4209-4ad6-a83b-ba3fd1a4efbc
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 51-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 0500a218-39f7-4f35-8eba-84a08f1b7b87
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 52-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 8c485609-3d78-4ed1-a4db-d2b3fabb326e
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 53-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 1114eb4c-2fc8-4062-8df7-b01d087b5679
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 54-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 977a76e5-e31f-4e1e-9d7a-94f706a4c839
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 55-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4228ebcc-a69f-4758-92ba-550aaacff0ba
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 56-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 56a511bd-f207-48f4-be5b-4652afe178a4
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 57-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: e0f7594b-c57c-4386-888c-a5f9cfa3bc95
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 58-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4c375625-fdef-40e0-9b9d-d8aeef1020b6
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 59-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: f240222f-39f0-4d35-b899-408a4fbc626c
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 60-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 9f366eb5-7f0f-4b3e-bf06-a90a738e78dc
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 61-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 3c8246ab-d03a-4f5e-a65c-e80a30d613ee
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 62-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 46543fe0-2e9e-4322-8f54-974fc19ca32c
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 63-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 91eb3270-e97f-4aca-a2cd-2183915b3c1f
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 64-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 2dbac56a-f634-4a1a-902c-f1f13aadb06c
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 65-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 22e277df-953c-4b90-82ed-387cc5679d46
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 66-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 5184e7d8-b476-4669-89b1-c5cfda92cbed
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 67-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: edb6d753-064b-42fc-b2ad-5a6e10e7b53c
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 68-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: ca2c3475-b128-46bd-8525-ae0cec0ab9da
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 69-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: a1606163-0b47-433e-b72a-ab8e74cc514b
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 70-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: a48dbf7d-7078-4f58-b99f-36fcbc348503
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 71-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 9a565f8f-aecc-429a-9678-9ba6e18f200d
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 72-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 809e9ee7-9f71-484a-b54c-099966d585f7
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 73-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 125ddb9f-4438-4014-9f22-c15a0e703bab
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 74-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 27cb600f-d4b5-4525-9467-712acfd399b6
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 75-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: b991fe14-1cee-4894-9e5a-25bfacff98d6
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 76-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: d40edefe-5e6a-46b9-89ba-fc6cc4b63c88
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 77-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 9e77f323-0472-4128-b807-4118c167e1e5
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 78-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: a77ce803-7278-4481-ba0e-6dae15d475e3
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 79-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: c49881f6-58ba-479b-99a2-00a46538bed9
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 80-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: ea404d1d-c2f7-40ce-abc9-e02b90dfc471
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 81-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 76ac21dc-6bf6-4719-97ed-1f861f6491b4
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 82-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: b99ae6cc-a947-4a97-bea1-f438f1007d26
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 83-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: 221bdfbc-483c-4b96-b42a-48919614afb1
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 84-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: d6b37a94-f034-4946-9096-48b668399f3e
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇸🇬 85-新加坡SG-HY2
+    type: hysteria2
+    server: sg.mjhy2.com
+    port: 1443
+    udp: true
+    password: fd15f1d9-a3f5-41e3-a755-f3e7bb32d78d
+    sni: sg.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 1-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 95e07c5f-e7f7-485b-aa35-9e279ec8b316
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 2-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 9fb3d8cd-76d2-4291-8061-765be56d5b92
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 3-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: cd1baa7d-f389-4223-b3a1-b5ee9337d6c1
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 4-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: a8b0de90-0078-4d5c-b9d3-209cda8a854a
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 5-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: d6cad560-2573-4bbe-ac89-a4c4ff8709cb
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 6-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: e43168df-dfa5-49ab-bc99-53e509bf465c
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 7-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4b269a4f-41d6-478a-be82-376161381167
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 8-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: fb200683-d7ca-4b97-8c32-0a858d0edda2
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 9-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 82653f63-d30a-4404-b5b4-a3896d9482f7
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 10-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 875a9b5f-f5f9-41e4-8e8f-8e8c03c19567
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 11-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 275858e0-bdf1-4116-bbab-11a9c5604c7a
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 12-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 00d7e8e3-3775-4b40-a43b-1ce8b9a49dfd
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 13-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 617c4102-fd42-4c4e-aa96-7523aa027ccf
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 14-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: bb40d961-c74e-4d5d-a420-cbee943a24c3
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 15-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 16ace05c-75fa-4b72-9a46-dab21f39e4d2
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 16-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: d4b4df1d-318c-4aec-bd9b-869696d0ea38
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 17-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 88c6bb2e-6c1b-4243-92a2-cb6b2f8ff0a3
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 18-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 6bd1c22c-864c-4e8a-bd5c-8fac1e1aea11
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 19-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 6f054f52-7a26-4732-83bd-2d9f37da4353
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 20-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: f5984198-0997-4e02-a66c-45998e2fdd66
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 21-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: c9854c3e-7836-4efa-97ff-38d8579cfb1e
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 22-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 7af510bd-54ef-4209-8436-f90b597b1ec1
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 23-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4de3c818-8363-4238-82f1-8e84ecc00566
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 24-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 6ea70b5a-89c5-4c68-a6f3-07380087019c
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 25-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: b2b249d4-1b01-4a9c-b89d-90c0db3ce65a
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 26-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 7cf306cb-764d-42d3-aec8-14b1beb911b0
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 27-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 45efc1d9-29c2-46ce-a32a-93863e7d84ae
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 28-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 3150ef4c-de85-42bb-b77e-717bf546c481
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 29-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 7edd9a1d-5e19-408b-90d7-c3d9d0baaa53
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 30-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 1b07524d-997a-47f1-a3bd-1b0e1dd57514
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 31-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 554565b9-4ae8-4552-a376-c21c0730834f
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 32-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: b7338c60-2184-4632-9c14-e07c7184a565
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 33-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 33068647-ad3c-42a5-99f1-caf867e6a96c
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 34-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 01a0f476-8cef-460d-9f0a-1b7b4a145173
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 35-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 307f97b4-cff9-48ca-8a45-7ba6a4898d8c
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 36-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: bb5cff6e-702f-4145-9802-7ea3530a3f1d
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 37-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: c0a2a41c-efef-429e-96dc-c18edec18858
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 38-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4c76bc07-88df-434c-a14e-b931e954f9a6
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 39-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: d49d3e98-6dce-4b2b-8305-44228ad152f8
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 40-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 3f76193d-134c-4464-8064-7db481336c2b
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 41-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: c4e8b42a-580c-4a94-abba-5d0ca6d90fdf
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 42-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 477c7a77-c6f1-4297-9eaa-81d39cc5f753
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 43-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4033ee3b-e57b-4667-9ea2-07d164b945e0
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 44-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 406641b0-5be3-40fa-b3e6-4d2e85a197aa
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 45-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: dedcfc46-7f2f-4b9e-a593-f41b8e92053c
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 46-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: b9ebc540-b397-4198-ab0e-50523ae002e1
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 47-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 003c7234-8c40-4adb-bcb8-adbdd121dc5a
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 48-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 9a7b46b4-0e46-4362-bf74-401d35ade1ad
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 49-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: a6984507-119e-4e26-b84f-fec54bdd5400
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 50-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: eff5508a-4209-4ad6-a83b-ba3fd1a4efbc
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 51-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 0500a218-39f7-4f35-8eba-84a08f1b7b87
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 52-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 8c485609-3d78-4ed1-a4db-d2b3fabb326e
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 53-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 1114eb4c-2fc8-4062-8df7-b01d087b5679
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 54-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 977a76e5-e31f-4e1e-9d7a-94f706a4c839
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 55-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4228ebcc-a69f-4758-92ba-550aaacff0ba
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 56-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 56a511bd-f207-48f4-be5b-4652afe178a4
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 57-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: e0f7594b-c57c-4386-888c-a5f9cfa3bc95
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 58-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4c375625-fdef-40e0-9b9d-d8aeef1020b6
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 59-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: f240222f-39f0-4d35-b899-408a4fbc626c
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 60-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 9f366eb5-7f0f-4b3e-bf06-a90a738e78dc
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 61-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 3c8246ab-d03a-4f5e-a65c-e80a30d613ee
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 62-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 46543fe0-2e9e-4322-8f54-974fc19ca32c
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 63-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 91eb3270-e97f-4aca-a2cd-2183915b3c1f
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 64-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 2dbac56a-f634-4a1a-902c-f1f13aadb06c
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 65-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 22e277df-953c-4b90-82ed-387cc5679d46
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 66-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 5184e7d8-b476-4669-89b1-c5cfda92cbed
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 67-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: edb6d753-064b-42fc-b2ad-5a6e10e7b53c
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 68-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: ca2c3475-b128-46bd-8525-ae0cec0ab9da
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 69-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: a1606163-0b47-433e-b72a-ab8e74cc514b
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 70-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: a48dbf7d-7078-4f58-b99f-36fcbc348503
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 71-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 9a565f8f-aecc-429a-9678-9ba6e18f200d
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 72-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 809e9ee7-9f71-484a-b54c-099966d585f7
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 73-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 125ddb9f-4438-4014-9f22-c15a0e703bab
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 74-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 27cb600f-d4b5-4525-9467-712acfd399b6
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 75-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: b991fe14-1cee-4894-9e5a-25bfacff98d6
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 76-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: d40edefe-5e6a-46b9-89ba-fc6cc4b63c88
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 77-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 9e77f323-0472-4128-b807-4118c167e1e5
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 78-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: a77ce803-7278-4481-ba0e-6dae15d475e3
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 79-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: c49881f6-58ba-479b-99a2-00a46538bed9
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 80-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: ea404d1d-c2f7-40ce-abc9-e02b90dfc471
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 81-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 76ac21dc-6bf6-4719-97ed-1f861f6491b4
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 82-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: b99ae6cc-a947-4a97-bea1-f438f1007d26
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 83-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: 221bdfbc-483c-4b96-b42a-48919614afb1
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 84-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: d6b37a94-f034-4946-9096-48b668399f3e
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇯🇵 85-日本JP-HY2
+    type: hysteria2
+    server: jp.mjhy2.com
+    port: 1443
+    udp: true
+    password: fd15f1d9-a3f5-41e3-a755-f3e7bb32d78d
+    sni: jp.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 1-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 95e07c5f-e7f7-485b-aa35-9e279ec8b316
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 2-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 9fb3d8cd-76d2-4291-8061-765be56d5b92
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 3-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: cd1baa7d-f389-4223-b3a1-b5ee9337d6c1
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 4-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: a8b0de90-0078-4d5c-b9d3-209cda8a854a
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 5-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: d6cad560-2573-4bbe-ac89-a4c4ff8709cb
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 6-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: e43168df-dfa5-49ab-bc99-53e509bf465c
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 7-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4b269a4f-41d6-478a-be82-376161381167
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 8-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: fb200683-d7ca-4b97-8c32-0a858d0edda2
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 9-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 82653f63-d30a-4404-b5b4-a3896d9482f7
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 10-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 875a9b5f-f5f9-41e4-8e8f-8e8c03c19567
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 11-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 275858e0-bdf1-4116-bbab-11a9c5604c7a
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 12-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 00d7e8e3-3775-4b40-a43b-1ce8b9a49dfd
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 13-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 617c4102-fd42-4c4e-aa96-7523aa027ccf
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 14-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: bb40d961-c74e-4d5d-a420-cbee943a24c3
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 15-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 16ace05c-75fa-4b72-9a46-dab21f39e4d2
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 16-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: d4b4df1d-318c-4aec-bd9b-869696d0ea38
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 17-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 88c6bb2e-6c1b-4243-92a2-cb6b2f8ff0a3
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 18-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 6bd1c22c-864c-4e8a-bd5c-8fac1e1aea11
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 19-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 6f054f52-7a26-4732-83bd-2d9f37da4353
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 20-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: f5984198-0997-4e02-a66c-45998e2fdd66
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 21-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: c9854c3e-7836-4efa-97ff-38d8579cfb1e
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 22-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 7af510bd-54ef-4209-8436-f90b597b1ec1
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 23-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4de3c818-8363-4238-82f1-8e84ecc00566
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 24-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 6ea70b5a-89c5-4c68-a6f3-07380087019c
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 25-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: b2b249d4-1b01-4a9c-b89d-90c0db3ce65a
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 26-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 7cf306cb-764d-42d3-aec8-14b1beb911b0
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 27-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 45efc1d9-29c2-46ce-a32a-93863e7d84ae
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 28-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 3150ef4c-de85-42bb-b77e-717bf546c481
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 29-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 7edd9a1d-5e19-408b-90d7-c3d9d0baaa53
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 30-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 1b07524d-997a-47f1-a3bd-1b0e1dd57514
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 31-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 554565b9-4ae8-4552-a376-c21c0730834f
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 32-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: b7338c60-2184-4632-9c14-e07c7184a565
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 33-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 33068647-ad3c-42a5-99f1-caf867e6a96c
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 34-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 01a0f476-8cef-460d-9f0a-1b7b4a145173
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 35-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 307f97b4-cff9-48ca-8a45-7ba6a4898d8c
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 36-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: bb5cff6e-702f-4145-9802-7ea3530a3f1d
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 37-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: c0a2a41c-efef-429e-96dc-c18edec18858
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 38-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4c76bc07-88df-434c-a14e-b931e954f9a6
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 39-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: d49d3e98-6dce-4b2b-8305-44228ad152f8
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 40-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 3f76193d-134c-4464-8064-7db481336c2b
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 41-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: c4e8b42a-580c-4a94-abba-5d0ca6d90fdf
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 42-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 477c7a77-c6f1-4297-9eaa-81d39cc5f753
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 43-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4033ee3b-e57b-4667-9ea2-07d164b945e0
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 44-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 406641b0-5be3-40fa-b3e6-4d2e85a197aa
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 45-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: dedcfc46-7f2f-4b9e-a593-f41b8e92053c
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 46-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: b9ebc540-b397-4198-ab0e-50523ae002e1
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 47-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 003c7234-8c40-4adb-bcb8-adbdd121dc5a
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 48-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 9a7b46b4-0e46-4362-bf74-401d35ade1ad
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 49-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: a6984507-119e-4e26-b84f-fec54bdd5400
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 50-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: eff5508a-4209-4ad6-a83b-ba3fd1a4efbc
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 51-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 0500a218-39f7-4f35-8eba-84a08f1b7b87
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 52-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 8c485609-3d78-4ed1-a4db-d2b3fabb326e
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 53-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 1114eb4c-2fc8-4062-8df7-b01d087b5679
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 54-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 977a76e5-e31f-4e1e-9d7a-94f706a4c839
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 55-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4228ebcc-a69f-4758-92ba-550aaacff0ba
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 56-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 56a511bd-f207-48f4-be5b-4652afe178a4
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 57-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: e0f7594b-c57c-4386-888c-a5f9cfa3bc95
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 58-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 4c375625-fdef-40e0-9b9d-d8aeef1020b6
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 59-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: f240222f-39f0-4d35-b899-408a4fbc626c
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 60-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 9f366eb5-7f0f-4b3e-bf06-a90a738e78dc
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 61-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 3c8246ab-d03a-4f5e-a65c-e80a30d613ee
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 62-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 46543fe0-2e9e-4322-8f54-974fc19ca32c
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 63-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 91eb3270-e97f-4aca-a2cd-2183915b3c1f
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 64-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 2dbac56a-f634-4a1a-902c-f1f13aadb06c
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 65-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 22e277df-953c-4b90-82ed-387cc5679d46
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 66-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 5184e7d8-b476-4669-89b1-c5cfda92cbed
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 67-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: edb6d753-064b-42fc-b2ad-5a6e10e7b53c
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 68-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: ca2c3475-b128-46bd-8525-ae0cec0ab9da
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 69-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: a1606163-0b47-433e-b72a-ab8e74cc514b
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 70-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: a48dbf7d-7078-4f58-b99f-36fcbc348503
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 71-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 9a565f8f-aecc-429a-9678-9ba6e18f200d
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 72-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 809e9ee7-9f71-484a-b54c-099966d585f7
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 73-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 125ddb9f-4438-4014-9f22-c15a0e703bab
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 74-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 27cb600f-d4b5-4525-9467-712acfd399b6
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 75-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: b991fe14-1cee-4894-9e5a-25bfacff98d6
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 76-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: d40edefe-5e6a-46b9-89ba-fc6cc4b63c88
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 77-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 9e77f323-0472-4128-b807-4118c167e1e5
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 78-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: a77ce803-7278-4481-ba0e-6dae15d475e3
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 79-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: c49881f6-58ba-479b-99a2-00a46538bed9
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 80-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: ea404d1d-c2f7-40ce-abc9-e02b90dfc471
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 81-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 76ac21dc-6bf6-4719-97ed-1f861f6491b4
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 82-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: b99ae6cc-a947-4a97-bea1-f438f1007d26
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 83-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: 221bdfbc-483c-4b96-b42a-48919614afb1
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 84-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: d6b37a94-f034-4946-9096-48b668399f3e
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+  - name: 🇰🇷 85-韩国KR-HY2
+    type: hysteria2
+    server: kr.mjhy2.com
+    port: 1443
+    udp: true
+    password: fd15f1d9-a3f5-41e3-a755-f3e7bb32d78d
+    sni: kr.mjhy2.com
+    skip-cert-verify: true
+proxy-groups:
+  - name: 🚀 节点选择
+    type: select
+    proxies:
+      - 🇸🇬 1-新加坡SG-HY2
+      - 🇸🇬 2-新加坡SG-HY2
+      - 🇸🇬 3-新加坡SG-HY2
+      - 🇸🇬 4-新加坡SG-HY2
+      - 🇸🇬 5-新加坡SG-HY2
+      - 🇸🇬 6-新加坡SG-HY2
+      - 🇸🇬 7-新加坡SG-HY2
+      - 🇸🇬 8-新加坡SG-HY2
+      - 🇸🇬 9-新加坡SG-HY2
+      - 🇸🇬 10-新加坡SG-HY2
+      - 🇸🇬 11-新加坡SG-HY2
+      - 🇸🇬 12-新加坡SG-HY2
+      - 🇸🇬 13-新加坡SG-HY2
+      - 🇸🇬 14-新加坡SG-HY2
+      - 🇸🇬 15-新加坡SG-HY2
+      - 🇸🇬 16-新加坡SG-HY2
+      - 🇸🇬 17-新加坡SG-HY2
+      - 🇸🇬 18-新加坡SG-HY2
+      - 🇸🇬 19-新加坡SG-HY2
+      - 🇸🇬 20-新加坡SG-HY2
+      - 🇸🇬 21-新加坡SG-HY2
+      - 🇸🇬 22-新加坡SG-HY2
+      - 🇸🇬 23-新加坡SG-HY2
+      - 🇸🇬 24-新加坡SG-HY2
+      - 🇸🇬 25-新加坡SG-HY2
+      - 🇸🇬 26-新加坡SG-HY2
+      - 🇸🇬 27-新加坡SG-HY2
+      - 🇸🇬 28-新加坡SG-HY2
+      - 🇸🇬 29-新加坡SG-HY2
+      - 🇸🇬 30-新加坡SG-HY2
+      - 🇸🇬 31-新加坡SG-HY2
+      - 🇸🇬 32-新加坡SG-HY2
+      - 🇸🇬 33-新加坡SG-HY2
+      - 🇸🇬 34-新加坡SG-HY2
+      - 🇸🇬 35-新加坡SG-HY2
+      - 🇸🇬 36-新加坡SG-HY2
+      - 🇸🇬 37-新加坡SG-HY2
+      - 🇸🇬 38-新加坡SG-HY2
+      - 🇸🇬 39-新加坡SG-HY2
+      - 🇸🇬 40-新加坡SG-HY2
+      - 🇸🇬 41-新加坡SG-HY2
+      - 🇸🇬 42-新加坡SG-HY2
+      - 🇸🇬 43-新加坡SG-HY2
+      - 🇸🇬 44-新加坡SG-HY2
+      - 🇸🇬 45-新加坡SG-HY2
+      - 🇸🇬 46-新加坡SG-HY2
+      - 🇸🇬 47-新加坡SG-HY2
+      - 🇸🇬 48-新加坡SG-HY2
+      - 🇸🇬 49-新加坡SG-HY2
+      - 🇸🇬 50-新加坡SG-HY2
+      - 🇸🇬 51-新加坡SG-HY2
+      - 🇸🇬 52-新加坡SG-HY2
+      - 🇸🇬 53-新加坡SG-HY2
+      - 🇸🇬 54-新加坡SG-HY2
+      - 🇸🇬 55-新加坡SG-HY2
+      - 🇸🇬 56-新加坡SG-HY2
+      - 🇸🇬 57-新加坡SG-HY2
+      - 🇸🇬 58-新加坡SG-HY2
+      - 🇸🇬 59-新加坡SG-HY2
+      - 🇸🇬 60-新加坡SG-HY2
+      - 🇸🇬 61-新加坡SG-HY2
+      - 🇸🇬 62-新加坡SG-HY2
+      - 🇸🇬 63-新加坡SG-HY2
+      - 🇸🇬 64-新加坡SG-HY2
+      - 🇸🇬 65-新加坡SG-HY2
+      - 🇸🇬 66-新加坡SG-HY2
+      - 🇸🇬 67-新加坡SG-HY2
+      - 🇸🇬 68-新加坡SG-HY2
+      - 🇸🇬 69-新加坡SG-HY2
+      - 🇸🇬 70-新加坡SG-HY2
+      - 🇸🇬 71-新加坡SG-HY2
+      - 🇸🇬 72-新加坡SG-HY2
+      - 🇸🇬 73-新加坡SG-HY2
+      - 🇸🇬 74-新加坡SG-HY2
+      - 🇸🇬 75-新加坡SG-HY2
+      - 🇸🇬 76-新加坡SG-HY2
+      - 🇸🇬 77-新加坡SG-HY2
+      - 🇸🇬 78-新加坡SG-HY2
+      - 🇸🇬 79-新加坡SG-HY2
+      - 🇸🇬 80-新加坡SG-HY2
+      - 🇸🇬 81-新加坡SG-HY2
+      - 🇸🇬 82-新加坡SG-HY2
+      - 🇸🇬 83-新加坡SG-HY2
+      - 🇸🇬 84-新加坡SG-HY2
+      - 🇸🇬 85-新加坡SG-HY2
+      - 🇯🇵 1-日本JP-HY2
+      - 🇯🇵 2-日本JP-HY2
+      - 🇯🇵 3-日本JP-HY2
+      - 🇯🇵 4-日本JP-HY2
+      - 🇯🇵 5-日本JP-HY2
+      - 🇯🇵 6-日本JP-HY2
+      - 🇯🇵 7-日本JP-HY2
+      - 🇯🇵 8-日本JP-HY2
+      - 🇯🇵 9-日本JP-HY2
+      - 🇯🇵 10-日本JP-HY2
+      - 🇯🇵 11-日本JP-HY2
+      - 🇯🇵 12-日本JP-HY2
+      - 🇯🇵 13-日本JP-HY2
+      - 🇯🇵 14-日本JP-HY2
+      - 🇯🇵 15-日本JP-HY2
+      - 🇯🇵 16-日本JP-HY2
+      - 🇯🇵 17-日本JP-HY2
+      - 🇯🇵 18-日本JP-HY2
+      - 🇯🇵 19-日本JP-HY2
+      - 🇯🇵 20-日本JP-HY2
+      - 🇯🇵 21-日本JP-HY2
+      - 🇯🇵 22-日本JP-HY2
+      - 🇯🇵 23-日本JP-HY2
+      - 🇯🇵 24-日本JP-HY2
+      - 🇯🇵 25-日本JP-HY2
+      - 🇯🇵 26-日本JP-HY2
+      - 🇯🇵 27-日本JP-HY2
+      - 🇯🇵 28-日本JP-HY2
+      - 🇯🇵 29-日本JP-HY2
+      - 🇯🇵 30-日本JP-HY2
+      - 🇯🇵 31-日本JP-HY2
+      - 🇯🇵 32-日本JP-HY2
+      - 🇯🇵 33-日本JP-HY2
+      - 🇯🇵 34-日本JP-HY2
+      - 🇯🇵 35-日本JP-HY2
+      - 🇯🇵 36-日本JP-HY2
+      - 🇯🇵 37-日本JP-HY2
+      - 🇯🇵 38-日本JP-HY2
+      - 🇯🇵 39-日本JP-HY2
+      - 🇯🇵 40-日本JP-HY2
+      - 🇯🇵 41-日本JP-HY2
+      - 🇯🇵 42-日本JP-HY2
+      - 🇯🇵 43-日本JP-HY2
+      - 🇯🇵 44-日本JP-HY2
+      - 🇯🇵 45-日本JP-HY2
+      - 🇯🇵 46-日本JP-HY2
+      - 🇯🇵 47-日本JP-HY2
+      - 🇯🇵 48-日本JP-HY2
+      - 🇯🇵 49-日本JP-HY2
+      - 🇯🇵 50-日本JP-HY2
+      - 🇯🇵 51-日本JP-HY2
+      - 🇯🇵 52-日本JP-HY2
+      - 🇯🇵 53-日本JP-HY2
+      - 🇯🇵 54-日本JP-HY2
+      - 🇯🇵 55-日本JP-HY2
+      - 🇯🇵 56-日本JP-HY2
+      - 🇯🇵 57-日本JP-HY2
+      - 🇯🇵 58-日本JP-HY2
+      - 🇯🇵 59-日本JP-HY2
+      - 🇯🇵 60-日本JP-HY2
+      - 🇯🇵 61-日本JP-HY2
+      - 🇯🇵 62-日本JP-HY2
+      - 🇯🇵 63-日本JP-HY2
+      - 🇯🇵 64-日本JP-HY2
+      - 🇯🇵 65-日本JP-HY2
+      - 🇯🇵 66-日本JP-HY2
+      - 🇯🇵 67-日本JP-HY2
+      - 🇯🇵 68-日本JP-HY2
+      - 🇯🇵 69-日本JP-HY2
+      - 🇯🇵 70-日本JP-HY2
+      - 🇯🇵 71-日本JP-HY2
+      - 🇯🇵 72-日本JP-HY2
+      - 🇯🇵 73-日本JP-HY2
+      - 🇯🇵 74-日本JP-HY2
+      - 🇯🇵 75-日本JP-HY2
+      - 🇯🇵 76-日本JP-HY2
+      - 🇯🇵 77-日本JP-HY2
+      - 🇯🇵 78-日本JP-HY2
+      - 🇯🇵 79-日本JP-HY2
+      - 🇯🇵 80-日本JP-HY2
+      - 🇯🇵 81-日本JP-HY2
+      - 🇯🇵 82-日本JP-HY2
+      - 🇯🇵 83-日本JP-HY2
+      - 🇯🇵 84-日本JP-HY2
+      - 🇯🇵 85-日本JP-HY2
+      - 🇰🇷 1-韩国KR-HY2
+      - 🇰🇷 2-韩国KR-HY2
+      - 🇰🇷 3-韩国KR-HY2
+      - 🇰🇷 4-韩国KR-HY2
+      - 🇰🇷 5-韩国KR-HY2
+      - 🇰🇷 6-韩国KR-HY2
+      - 🇰🇷 7-韩国KR-HY2
+      - 🇰🇷 8-韩国KR-HY2
+      - 🇰🇷 9-韩国KR-HY2
+      - 🇰🇷 10-韩国KR-HY2
+      - 🇰🇷 11-韩国KR-HY2
+      - 🇰🇷 12-韩国KR-HY2
+      - 🇰🇷 13-韩国KR-HY2
+      - 🇰🇷 14-韩国KR-HY2
+      - 🇰🇷 15-韩国KR-HY2
+      - 🇰🇷 16-韩国KR-HY2
+      - 🇰🇷 17-韩国KR-HY2
+      - 🇰🇷 18-韩国KR-HY2
+      - 🇰🇷 19-韩国KR-HY2
+      - 🇰🇷 20-韩国KR-HY2
+      - 🇰🇷 21-韩国KR-HY2
+      - 🇰🇷 22-韩国KR-HY2
+      - 🇰🇷 23-韩国KR-HY2
+      - 🇰🇷 24-韩国KR-HY2
+      - 🇰🇷 25-韩国KR-HY2
+      - 🇰🇷 26-韩国KR-HY2
+      - 🇰🇷 27-韩国KR-HY2
+      - 🇰🇷 28-韩国KR-HY2
+      - 🇰🇷 29-韩国KR-HY2
+      - 🇰🇷 30-韩国KR-HY2
+      - 🇰🇷 31-韩国KR-HY2
+      - 🇰🇷 32-韩国KR-HY2
+      - 🇰🇷 33-韩国KR-HY2
+      - 🇰🇷 34-韩国KR-HY2
+      - 🇰🇷 35-韩国KR-HY2
+      - 🇰🇷 36-韩国KR-HY2
+      - 🇰🇷 37-韩国KR-HY2
+      - 🇰🇷 38-韩国KR-HY2
+      - 🇰🇷 39-韩国KR-HY2
+      - 🇰🇷 40-韩国KR-HY2
+      - 🇰🇷 41-韩国KR-HY2
+      - 🇰🇷 42-韩国KR-HY2
+      - 🇰🇷 43-韩国KR-HY2
+      - 🇰🇷 44-韩国KR-HY2
+      - 🇰🇷 45-韩国KR-HY2
+      - 🇰🇷 46-韩国KR-HY2
+      - 🇰🇷 47-韩国KR-HY2
+      - 🇰🇷 48-韩国KR-HY2
+      - 🇰🇷 49-韩国KR-HY2
+      - 🇰🇷 50-韩国KR-HY2
+      - 🇰🇷 51-韩国KR-HY2
+      - 🇰🇷 52-韩国KR-HY2
+      - 🇰🇷 53-韩国KR-HY2
+      - 🇰🇷 54-韩国KR-HY2
+      - 🇰🇷 55-韩国KR-HY2
+      - 🇰🇷 56-韩国KR-HY2
+      - 🇰🇷 57-韩国KR-HY2
+      - 🇰🇷 58-韩国KR-HY2
+      - 🇰🇷 59-韩国KR-HY2
+      - 🇰🇷 60-韩国KR-HY2
+      - 🇰🇷 61-韩国KR-HY2
+      - 🇰🇷 62-韩国KR-HY2
+      - 🇰🇷 63-韩国KR-HY2
+      - 🇰🇷 64-韩国KR-HY2
+      - 🇰🇷 65-韩国KR-HY2
+      - 🇰🇷 66-韩国KR-HY2
+      - 🇰🇷 67-韩国KR-HY2
+      - 🇰🇷 68-韩国KR-HY2
+      - 🇰🇷 69-韩国KR-HY2
+      - 🇰🇷 70-韩国KR-HY2
+      - 🇰🇷 71-韩国KR-HY2
+      - 🇰🇷 72-韩国KR-HY2
+      - 🇰🇷 73-韩国KR-HY2
+      - 🇰🇷 74-韩国KR-HY2
+      - 🇰🇷 75-韩国KR-HY2
+      - 🇰🇷 76-韩国KR-HY2
+      - 🇰🇷 77-韩国KR-HY2
+      - 🇰🇷 78-韩国KR-HY2
+      - 🇰🇷 79-韩国KR-HY2
+      - 🇰🇷 80-韩国KR-HY2
+      - 🇰🇷 81-韩国KR-HY2
+      - 🇰🇷 82-韩国KR-HY2
+      - 🇰🇷 83-韩国KR-HY2
+      - 🇰🇷 84-韩国KR-HY2
+      - 🇰🇷 85-韩国KR-HY2
+  - name: 🌍 国外媒体
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - 🇸🇬 1-新加坡SG-HY2
+      - 🇸🇬 2-新加坡SG-HY2
+      - 🇸🇬 3-新加坡SG-HY2
+      - 🇸🇬 4-新加坡SG-HY2
+      - 🇸🇬 5-新加坡SG-HY2
+      - 🇸🇬 6-新加坡SG-HY2
+      - 🇸🇬 7-新加坡SG-HY2
+      - 🇸🇬 8-新加坡SG-HY2
+      - 🇸🇬 9-新加坡SG-HY2
+      - 🇸🇬 10-新加坡SG-HY2
+      - 🇸🇬 11-新加坡SG-HY2
+      - 🇸🇬 12-新加坡SG-HY2
+      - 🇸🇬 13-新加坡SG-HY2
+      - 🇸🇬 14-新加坡SG-HY2
+      - 🇸🇬 15-新加坡SG-HY2
+      - 🇸🇬 16-新加坡SG-HY2
+      - 🇸🇬 17-新加坡SG-HY2
+      - 🇸🇬 18-新加坡SG-HY2
+      - 🇸🇬 19-新加坡SG-HY2
+      - 🇸🇬 20-新加坡SG-HY2
+      - 🇸🇬 21-新加坡SG-HY2
+      - 🇸🇬 22-新加坡SG-HY2
+      - 🇸🇬 23-新加坡SG-HY2
+      - 🇸🇬 24-新加坡SG-HY2
+      - 🇸🇬 25-新加坡SG-HY2
+      - 🇸🇬 26-新加坡SG-HY2
+      - 🇸🇬 27-新加坡SG-HY2
+      - 🇸🇬 28-新加坡SG-HY2
+      - 🇸🇬 29-新加坡SG-HY2
+      - 🇸🇬 30-新加坡SG-HY2
+      - 🇸🇬 31-新加坡SG-HY2
+      - 🇸🇬 32-新加坡SG-HY2
+      - 🇸🇬 33-新加坡SG-HY2
+      - 🇸🇬 34-新加坡SG-HY2
+      - 🇸🇬 35-新加坡SG-HY2
+      - 🇸🇬 36-新加坡SG-HY2
+      - 🇸🇬 37-新加坡SG-HY2
+      - 🇸🇬 38-新加坡SG-HY2
+      - 🇸🇬 39-新加坡SG-HY2
+      - 🇸🇬 40-新加坡SG-HY2
+      - 🇸🇬 41-新加坡SG-HY2
+      - 🇸🇬 42-新加坡SG-HY2
+      - 🇸🇬 43-新加坡SG-HY2
+      - 🇸🇬 44-新加坡SG-HY2
+      - 🇸🇬 45-新加坡SG-HY2
+      - 🇸🇬 46-新加坡SG-HY2
+      - 🇸🇬 47-新加坡SG-HY2
+      - 🇸🇬 48-新加坡SG-HY2
+      - 🇸🇬 49-新加坡SG-HY2
+      - 🇸🇬 50-新加坡SG-HY2
+      - 🇸🇬 51-新加坡SG-HY2
+      - 🇸🇬 52-新加坡SG-HY2
+      - 🇸🇬 53-新加坡SG-HY2
+      - 🇸🇬 54-新加坡SG-HY2
+      - 🇸🇬 55-新加坡SG-HY2
+      - 🇸🇬 56-新加坡SG-HY2
+      - 🇸🇬 57-新加坡SG-HY2
+      - 🇸🇬 58-新加坡SG-HY2
+      - 🇸🇬 59-新加坡SG-HY2
+      - 🇸🇬 60-新加坡SG-HY2
+      - 🇸🇬 61-新加坡SG-HY2
+      - 🇸🇬 62-新加坡SG-HY2
+      - 🇸🇬 63-新加坡SG-HY2
+      - 🇸🇬 64-新加坡SG-HY2
+      - 🇸🇬 65-新加坡SG-HY2
+      - 🇸🇬 66-新加坡SG-HY2
+      - 🇸🇬 67-新加坡SG-HY2
+      - 🇸🇬 68-新加坡SG-HY2
+      - 🇸🇬 69-新加坡SG-HY2
+      - 🇸🇬 70-新加坡SG-HY2
+      - 🇸🇬 71-新加坡SG-HY2
+      - 🇸🇬 72-新加坡SG-HY2
+      - 🇸🇬 73-新加坡SG-HY2
+      - 🇸🇬 74-新加坡SG-HY2
+      - 🇸🇬 75-新加坡SG-HY2
+      - 🇸🇬 76-新加坡SG-HY2
+      - 🇸🇬 77-新加坡SG-HY2
+      - 🇸🇬 78-新加坡SG-HY2
+      - 🇸🇬 79-新加坡SG-HY2
+      - 🇸🇬 80-新加坡SG-HY2
+      - 🇸🇬 81-新加坡SG-HY2
+      - 🇸🇬 82-新加坡SG-HY2
+      - 🇸🇬 83-新加坡SG-HY2
+      - 🇸🇬 84-新加坡SG-HY2
+      - 🇸🇬 85-新加坡SG-HY2
+      - 🇯🇵 1-日本JP-HY2
+      - 🇯🇵 2-日本JP-HY2
+      - 🇯🇵 3-日本JP-HY2
+      - 🇯🇵 4-日本JP-HY2
+      - 🇯🇵 5-日本JP-HY2
+      - 🇯🇵 6-日本JP-HY2
+      - 🇯🇵 7-日本JP-HY2
+      - 🇯🇵 8-日本JP-HY2
+      - 🇯🇵 9-日本JP-HY2
+      - 🇯🇵 10-日本JP-HY2
+      - 🇯🇵 11-日本JP-HY2
+      - 🇯🇵 12-日本JP-HY2
+      - 🇯🇵 13-日本JP-HY2
+      - 🇯🇵 14-日本JP-HY2
+      - 🇯🇵 15-日本JP-HY2
+      - 🇯🇵 16-日本JP-HY2
+      - 🇯🇵 17-日本JP-HY2
+      - 🇯🇵 18-日本JP-HY2
+      - 🇯🇵 19-日本JP-HY2
+      - 🇯🇵 20-日本JP-HY2
+      - 🇯🇵 21-日本JP-HY2
+      - 🇯🇵 22-日本JP-HY2
+      - 🇯🇵 23-日本JP-HY2
+      - 🇯🇵 24-日本JP-HY2
+      - 🇯🇵 25-日本JP-HY2
+      - 🇯🇵 26-日本JP-HY2
+      - 🇯🇵 27-日本JP-HY2
+      - 🇯🇵 28-日本JP-HY2
+      - 🇯🇵 29-日本JP-HY2
+      - 🇯🇵 30-日本JP-HY2
+      - 🇯🇵 31-日本JP-HY2
+      - 🇯🇵 32-日本JP-HY2
+      - 🇯🇵 33-日本JP-HY2
+      - 🇯🇵 34-日本JP-HY2
+      - 🇯🇵 35-日本JP-HY2
+      - 🇯🇵 36-日本JP-HY2
+      - 🇯🇵 37-日本JP-HY2
+      - 🇯🇵 38-日本JP-HY2
+      - 🇯🇵 39-日本JP-HY2
+      - 🇯🇵 40-日本JP-HY2
+      - 🇯🇵 41-日本JP-HY2
+      - 🇯🇵 42-日本JP-HY2
+      - 🇯🇵 43-日本JP-HY2
+      - 🇯🇵 44-日本JP-HY2
+      - 🇯🇵 45-日本JP-HY2
+      - 🇯🇵 46-日本JP-HY2
+      - 🇯🇵 47-日本JP-HY2
+      - 🇯🇵 48-日本JP-HY2
+      - 🇯🇵 49-日本JP-HY2
+      - 🇯🇵 50-日本JP-HY2
+      - 🇯🇵 51-日本JP-HY2
+      - 🇯🇵 52-日本JP-HY2
+      - 🇯🇵 53-日本JP-HY2
+      - 🇯🇵 54-日本JP-HY2
+      - 🇯🇵 55-日本JP-HY2
+      - 🇯🇵 56-日本JP-HY2
+      - 🇯🇵 57-日本JP-HY2
+      - 🇯🇵 58-日本JP-HY2
+      - 🇯🇵 59-日本JP-HY2
+      - 🇯🇵 60-日本JP-HY2
+      - 🇯🇵 61-日本JP-HY2
+      - 🇯🇵 62-日本JP-HY2
+      - 🇯🇵 63-日本JP-HY2
+      - 🇯🇵 64-日本JP-HY2
+      - 🇯🇵 65-日本JP-HY2
+      - 🇯🇵 66-日本JP-HY2
+      - 🇯🇵 67-日本JP-HY2
+      - 🇯🇵 68-日本JP-HY2
+      - 🇯🇵 69-日本JP-HY2
+      - 🇯🇵 70-日本JP-HY2
+      - 🇯🇵 71-日本JP-HY2
+      - 🇯🇵 72-日本JP-HY2
+      - 🇯🇵 73-日本JP-HY2
+      - 🇯🇵 74-日本JP-HY2
+      - 🇯🇵 75-日本JP-HY2
+      - 🇯🇵 76-日本JP-HY2
+      - 🇯🇵 77-日本JP-HY2
+      - 🇯🇵 78-日本JP-HY2
+      - 🇯🇵 79-日本JP-HY2
+      - 🇯🇵 80-日本JP-HY2
+      - 🇯🇵 81-日本JP-HY2
+      - 🇯🇵 82-日本JP-HY2
+      - 🇯🇵 83-日本JP-HY2
+      - 🇯🇵 84-日本JP-HY2
+      - 🇯🇵 85-日本JP-HY2
+      - 🇰🇷 1-韩国KR-HY2
+      - 🇰🇷 2-韩国KR-HY2
+      - 🇰🇷 3-韩国KR-HY2
+      - 🇰🇷 4-韩国KR-HY2
+      - 🇰🇷 5-韩国KR-HY2
+      - 🇰🇷 6-韩国KR-HY2
+      - 🇰🇷 7-韩国KR-HY2
+      - 🇰🇷 8-韩国KR-HY2
+      - 🇰🇷 9-韩国KR-HY2
+      - 🇰🇷 10-韩国KR-HY2
+      - 🇰🇷 11-韩国KR-HY2
+      - 🇰🇷 12-韩国KR-HY2
+      - 🇰🇷 13-韩国KR-HY2
+      - 🇰🇷 14-韩国KR-HY2
+      - 🇰🇷 15-韩国KR-HY2
+      - 🇰🇷 16-韩国KR-HY2
+      - 🇰🇷 17-韩国KR-HY2
+      - 🇰🇷 18-韩国KR-HY2
+      - 🇰🇷 19-韩国KR-HY2
+      - 🇰🇷 20-韩国KR-HY2
+      - 🇰🇷 21-韩国KR-HY2
+      - 🇰🇷 22-韩国KR-HY2
+      - 🇰🇷 23-韩国KR-HY2
+      - 🇰🇷 24-韩国KR-HY2
+      - 🇰🇷 25-韩国KR-HY2
+      - 🇰🇷 26-韩国KR-HY2
+      - 🇰🇷 27-韩国KR-HY2
+      - 🇰🇷 28-韩国KR-HY2
+      - 🇰🇷 29-韩国KR-HY2
+      - 🇰🇷 30-韩国KR-HY2
+      - 🇰🇷 31-韩国KR-HY2
+      - 🇰🇷 32-韩国KR-HY2
+      - 🇰🇷 33-韩国KR-HY2
+      - 🇰🇷 34-韩国KR-HY2
+      - 🇰🇷 35-韩国KR-HY2
+      - 🇰🇷 36-韩国KR-HY2
+      - 🇰🇷 37-韩国KR-HY2
+      - 🇰🇷 38-韩国KR-HY2
+      - 🇰🇷 39-韩国KR-HY2
+      - 🇰🇷 40-韩国KR-HY2
+      - 🇰🇷 41-韩国KR-HY2
+      - 🇰🇷 42-韩国KR-HY2
+      - 🇰🇷 43-韩国KR-HY2
+      - 🇰🇷 44-韩国KR-HY2
+      - 🇰🇷 45-韩国KR-HY2
+      - 🇰🇷 46-韩国KR-HY2
+      - 🇰🇷 47-韩国KR-HY2
+      - 🇰🇷 48-韩国KR-HY2
+      - 🇰🇷 49-韩国KR-HY2
+      - 🇰🇷 50-韩国KR-HY2
+      - 🇰🇷 51-韩国KR-HY2
+      - 🇰🇷 52-韩国KR-HY2
+      - 🇰🇷 53-韩国KR-HY2
+      - 🇰🇷 54-韩国KR-HY2
+      - 🇰🇷 55-韩国KR-HY2
+      - 🇰🇷 56-韩国KR-HY2
+      - 🇰🇷 57-韩国KR-HY2
+      - 🇰🇷 58-韩国KR-HY2
+      - 🇰🇷 59-韩国KR-HY2
+      - 🇰🇷 60-韩国KR-HY2
+      - 🇰🇷 61-韩国KR-HY2
+      - 🇰🇷 62-韩国KR-HY2
+      - 🇰🇷 63-韩国KR-HY2
+      - 🇰🇷 64-韩国KR-HY2
+      - 🇰🇷 65-韩国KR-HY2
+      - 🇰🇷 66-韩国KR-HY2
+      - 🇰🇷 67-韩国KR-HY2
+      - 🇰🇷 68-韩国KR-HY2
+      - 🇰🇷 69-韩国KR-HY2
+      - 🇰🇷 70-韩国KR-HY2
+      - 🇰🇷 71-韩国KR-HY2
+      - 🇰🇷 72-韩国KR-HY2
+      - 🇰🇷 73-韩国KR-HY2
+      - 🇰🇷 74-韩国KR-HY2
+      - 🇰🇷 75-韩国KR-HY2
+      - 🇰🇷 76-韩国KR-HY2
+      - 🇰🇷 77-韩国KR-HY2
+      - 🇰🇷 78-韩国KR-HY2
+      - 🇰🇷 79-韩国KR-HY2
+      - 🇰🇷 80-韩国KR-HY2
+      - 🇰🇷 81-韩国KR-HY2
+      - 🇰🇷 82-韩国KR-HY2
+      - 🇰🇷 83-韩国KR-HY2
+      - 🇰🇷 84-韩国KR-HY2
+      - 🇰🇷 85-韩国KR-HY2
+  - name: 📲 Telegram
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - 🇸🇬 1-新加坡SG-HY2
+      - 🇸🇬 2-新加坡SG-HY2
+      - 🇸🇬 3-新加坡SG-HY2
+      - 🇸🇬 4-新加坡SG-HY2
+      - 🇸🇬 5-新加坡SG-HY2
+      - 🇸🇬 6-新加坡SG-HY2
+      - 🇸🇬 7-新加坡SG-HY2
+      - 🇸🇬 8-新加坡SG-HY2
+      - 🇸🇬 9-新加坡SG-HY2
+      - 🇸🇬 10-新加坡SG-HY2
+      - 🇸🇬 11-新加坡SG-HY2
+      - 🇸🇬 12-新加坡SG-HY2
+      - 🇸🇬 13-新加坡SG-HY2
+      - 🇸🇬 14-新加坡SG-HY2
+      - 🇸🇬 15-新加坡SG-HY2
+      - 🇸🇬 16-新加坡SG-HY2
+      - 🇸🇬 17-新加坡SG-HY2
+      - 🇸🇬 18-新加坡SG-HY2
+      - 🇸🇬 19-新加坡SG-HY2
+      - 🇸🇬 20-新加坡SG-HY2
+      - 🇸🇬 21-新加坡SG-HY2
+      - 🇸🇬 22-新加坡SG-HY2
+      - 🇸🇬 23-新加坡SG-HY2
+      - 🇸🇬 24-新加坡SG-HY2
+      - 🇸🇬 25-新加坡SG-HY2
+      - 🇸🇬 26-新加坡SG-HY2
+      - 🇸🇬 27-新加坡SG-HY2
+      - 🇸🇬 28-新加坡SG-HY2
+      - 🇸🇬 29-新加坡SG-HY2
+      - 🇸🇬 30-新加坡SG-HY2
+      - 🇸🇬 31-新加坡SG-HY2
+      - 🇸🇬 32-新加坡SG-HY2
+      - 🇸🇬 33-新加坡SG-HY2
+      - 🇸🇬 34-新加坡SG-HY2
+      - 🇸🇬 35-新加坡SG-HY2
+      - 🇸🇬 36-新加坡SG-HY2
+      - 🇸🇬 37-新加坡SG-HY2
+      - 🇸🇬 38-新加坡SG-HY2
+      - 🇸🇬 39-新加坡SG-HY2
+      - 🇸🇬 40-新加坡SG-HY2
+      - 🇸🇬 41-新加坡SG-HY2
+      - 🇸🇬 42-新加坡SG-HY2
+      - 🇸🇬 43-新加坡SG-HY2
+      - 🇸🇬 44-新加坡SG-HY2
+      - 🇸🇬 45-新加坡SG-HY2
+      - 🇸🇬 46-新加坡SG-HY2
+      - 🇸🇬 47-新加坡SG-HY2
+      - 🇸🇬 48-新加坡SG-HY2
+      - 🇸🇬 49-新加坡SG-HY2
+      - 🇸🇬 50-新加坡SG-HY2
+      - 🇸🇬 51-新加坡SG-HY2
+      - 🇸🇬 52-新加坡SG-HY2
+      - 🇸🇬 53-新加坡SG-HY2
+      - 🇸🇬 54-新加坡SG-HY2
+      - 🇸🇬 55-新加坡SG-HY2
+      - 🇸🇬 56-新加坡SG-HY2
+      - 🇸🇬 57-新加坡SG-HY2
+      - 🇸🇬 58-新加坡SG-HY2
+      - 🇸🇬 59-新加坡SG-HY2
+      - 🇸🇬 60-新加坡SG-HY2
+      - 🇸🇬 61-新加坡SG-HY2
+      - 🇸🇬 62-新加坡SG-HY2
+      - 🇸🇬 63-新加坡SG-HY2
+      - 🇸🇬 64-新加坡SG-HY2
+      - 🇸🇬 65-新加坡SG-HY2
+      - 🇸🇬 66-新加坡SG-HY2
+      - 🇸🇬 67-新加坡SG-HY2
+      - 🇸🇬 68-新加坡SG-HY2
+      - 🇸🇬 69-新加坡SG-HY2
+      - 🇸🇬 70-新加坡SG-HY2
+      - 🇸🇬 71-新加坡SG-HY2
+      - 🇸🇬 72-新加坡SG-HY2
+      - 🇸🇬 73-新加坡SG-HY2
+      - 🇸🇬 74-新加坡SG-HY2
+      - 🇸🇬 75-新加坡SG-HY2
+      - 🇸🇬 76-新加坡SG-HY2
+      - 🇸🇬 77-新加坡SG-HY2
+      - 🇸🇬 78-新加坡SG-HY2
+      - 🇸🇬 79-新加坡SG-HY2
+      - 🇸🇬 80-新加坡SG-HY2
+      - 🇸🇬 81-新加坡SG-HY2
+      - 🇸🇬 82-新加坡SG-HY2
+      - 🇸🇬 83-新加坡SG-HY2
+      - 🇸🇬 84-新加坡SG-HY2
+      - 🇸🇬 85-新加坡SG-HY2
+      - 🇯🇵 1-日本JP-HY2
+      - 🇯🇵 2-日本JP-HY2
+      - 🇯🇵 3-日本JP-HY2
+      - 🇯🇵 4-日本JP-HY2
+      - 🇯🇵 5-日本JP-HY2
+      - 🇯🇵 6-日本JP-HY2
+      - 🇯🇵 7-日本JP-HY2
+      - 🇯🇵 8-日本JP-HY2
+      - 🇯🇵 9-日本JP-HY2
+      - 🇯🇵 10-日本JP-HY2
+      - 🇯🇵 11-日本JP-HY2
+      - 🇯🇵 12-日本JP-HY2
+      - 🇯🇵 13-日本JP-HY2
+      - 🇯🇵 14-日本JP-HY2
+      - 🇯🇵 15-日本JP-HY2
+      - 🇯🇵 16-日本JP-HY2
+      - 🇯🇵 17-日本JP-HY2
+      - 🇯🇵 18-日本JP-HY2
+      - 🇯🇵 19-日本JP-HY2
+      - 🇯🇵 20-日本JP-HY2
+      - 🇯🇵 21-日本JP-HY2
+      - 🇯🇵 22-日本JP-HY2
+      - 🇯🇵 23-日本JP-HY2
+      - 🇯🇵 24-日本JP-HY2
+      - 🇯🇵 25-日本JP-HY2
+      - 🇯🇵 26-日本JP-HY2
+      - 🇯🇵 27-日本JP-HY2
+      - 🇯🇵 28-日本JP-HY2
+      - 🇯🇵 29-日本JP-HY2
+      - 🇯🇵 30-日本JP-HY2
+      - 🇯🇵 31-日本JP-HY2
+      - 🇯🇵 32-日本JP-HY2
+      - 🇯🇵 33-日本JP-HY2
+      - 🇯🇵 34-日本JP-HY2
+      - 🇯🇵 35-日本JP-HY2
+      - 🇯🇵 36-日本JP-HY2
+      - 🇯🇵 37-日本JP-HY2
+      - 🇯🇵 38-日本JP-HY2
+      - 🇯🇵 39-日本JP-HY2
+      - 🇯🇵 40-日本JP-HY2
+      - 🇯🇵 41-日本JP-HY2
+      - 🇯🇵 42-日本JP-HY2
+      - 🇯🇵 43-日本JP-HY2
+      - 🇯🇵 44-日本JP-HY2
+      - 🇯🇵 45-日本JP-HY2
+      - 🇯🇵 46-日本JP-HY2
+      - 🇯🇵 47-日本JP-HY2
+      - 🇯🇵 48-日本JP-HY2
+      - 🇯🇵 49-日本JP-HY2
+      - 🇯🇵 50-日本JP-HY2
+      - 🇯🇵 51-日本JP-HY2
+      - 🇯🇵 52-日本JP-HY2
+      - 🇯🇵 53-日本JP-HY2
+      - 🇯🇵 54-日本JP-HY2
+      - 🇯🇵 55-日本JP-HY2
+      - 🇯🇵 56-日本JP-HY2
+      - 🇯🇵 57-日本JP-HY2
+      - 🇯🇵 58-日本JP-HY2
+      - 🇯🇵 59-日本JP-HY2
+      - 🇯🇵 60-日本JP-HY2
+      - 🇯🇵 61-日本JP-HY2
+      - 🇯🇵 62-日本JP-HY2
+      - 🇯🇵 63-日本JP-HY2
+      - 🇯🇵 64-日本JP-HY2
+      - 🇯🇵 65-日本JP-HY2
+      - 🇯🇵 66-日本JP-HY2
+      - 🇯🇵 67-日本JP-HY2
+      - 🇯🇵 68-日本JP-HY2
+      - 🇯🇵 69-日本JP-HY2
+      - 🇯🇵 70-日本JP-HY2
+      - 🇯🇵 71-日本JP-HY2
+      - 🇯🇵 72-日本JP-HY2
+      - 🇯🇵 73-日本JP-HY2
+      - 🇯🇵 74-日本JP-HY2
+      - 🇯🇵 75-日本JP-HY2
+      - 🇯🇵 76-日本JP-HY2
+      - 🇯🇵 77-日本JP-HY2
+      - 🇯🇵 78-日本JP-HY2
+      - 🇯🇵 79-日本JP-HY2
+      - 🇯🇵 80-日本JP-HY2
+      - 🇯🇵 81-日本JP-HY2
+      - 🇯🇵 82-日本JP-HY2
+      - 🇯🇵 83-日本JP-HY2
+      - 🇯🇵 84-日本JP-HY2
+      - 🇯🇵 85-日本JP-HY2
+      - 🇰🇷 1-韩国KR-HY2
+      - 🇰🇷 2-韩国KR-HY2
+      - 🇰🇷 3-韩国KR-HY2
+      - 🇰🇷 4-韩国KR-HY2
+      - 🇰🇷 5-韩国KR-HY2
+      - 🇰🇷 6-韩国KR-HY2
+      - 🇰🇷 7-韩国KR-HY2
+      - 🇰🇷 8-韩国KR-HY2
+      - 🇰🇷 9-韩国KR-HY2
+      - 🇰🇷 10-韩国KR-HY2
+      - 🇰🇷 11-韩国KR-HY2
+      - 🇰🇷 12-韩国KR-HY2
+      - 🇰🇷 13-韩国KR-HY2
+      - 🇰🇷 14-韩国KR-HY2
+      - 🇰🇷 15-韩国KR-HY2
+      - 🇰🇷 16-韩国KR-HY2
+      - 🇰🇷 17-韩国KR-HY2
+      - 🇰🇷 18-韩国KR-HY2
+      - 🇰🇷 19-韩国KR-HY2
+      - 🇰🇷 20-韩国KR-HY2
+      - 🇰🇷 21-韩国KR-HY2
+      - 🇰🇷 22-韩国KR-HY2
+      - 🇰🇷 23-韩国KR-HY2
+      - 🇰🇷 24-韩国KR-HY2
+      - 🇰🇷 25-韩国KR-HY2
+      - 🇰🇷 26-韩国KR-HY2
+      - 🇰🇷 27-韩国KR-HY2
+      - 🇰🇷 28-韩国KR-HY2
+      - 🇰🇷 29-韩国KR-HY2
+      - 🇰🇷 30-韩国KR-HY2
+      - 🇰🇷 31-韩国KR-HY2
+      - 🇰🇷 32-韩国KR-HY2
+      - 🇰🇷 33-韩国KR-HY2
+      - 🇰🇷 34-韩国KR-HY2
+      - 🇰🇷 35-韩国KR-HY2
+      - 🇰🇷 36-韩国KR-HY2
+      - 🇰🇷 37-韩国KR-HY2
+      - 🇰🇷 38-韩国KR-HY2
+      - 🇰🇷 39-韩国KR-HY2
+      - 🇰🇷 40-韩国KR-HY2
+      - 🇰🇷 41-韩国KR-HY2
+      - 🇰🇷 42-韩国KR-HY2
+      - 🇰🇷 43-韩国KR-HY2
+      - 🇰🇷 44-韩国KR-HY2
+      - 🇰🇷 45-韩国KR-HY2
+      - 🇰🇷 46-韩国KR-HY2
+      - 🇰🇷 47-韩国KR-HY2
+      - 🇰🇷 48-韩国KR-HY2
+      - 🇰🇷 49-韩国KR-HY2
+      - 🇰🇷 50-韩国KR-HY2
+      - 🇰🇷 51-韩国KR-HY2
+      - 🇰🇷 52-韩国KR-HY2
+      - 🇰🇷 53-韩国KR-HY2
+      - 🇰🇷 54-韩国KR-HY2
+      - 🇰🇷 55-韩国KR-HY2
+      - 🇰🇷 56-韩国KR-HY2
+      - 🇰🇷 57-韩国KR-HY2
+      - 🇰🇷 58-韩国KR-HY2
+      - 🇰🇷 59-韩国KR-HY2
+      - 🇰🇷 60-韩国KR-HY2
+      - 🇰🇷 61-韩国KR-HY2
+      - 🇰🇷 62-韩国KR-HY2
+      - 🇰🇷 63-韩国KR-HY2
+      - 🇰🇷 64-韩国KR-HY2
+      - 🇰🇷 65-韩国KR-HY2
+      - 🇰🇷 66-韩国KR-HY2
+      - 🇰🇷 67-韩国KR-HY2
+      - 🇰🇷 68-韩国KR-HY2
+      - 🇰🇷 69-韩国KR-HY2
+      - 🇰🇷 70-韩国KR-HY2
+      - 🇰🇷 71-韩国KR-HY2
+      - 🇰🇷 72-韩国KR-HY2
+      - 🇰🇷 73-韩国KR-HY2
+      - 🇰🇷 74-韩国KR-HY2
+      - 🇰🇷 75-韩国KR-HY2
+      - 🇰🇷 76-韩国KR-HY2
+      - 🇰🇷 77-韩国KR-HY2
+      - 🇰🇷 78-韩国KR-HY2
+      - 🇰🇷 79-韩国KR-HY2
+      - 🇰🇷 80-韩国KR-HY2
+      - 🇰🇷 81-韩国KR-HY2
+      - 🇰🇷 82-韩国KR-HY2
+      - 🇰🇷 83-韩国KR-HY2
+      - 🇰🇷 84-韩国KR-HY2
+      - 🇰🇷 85-韩国KR-HY2
+  - name: Ⓜ️ 微软服务
+    type: select
+    proxies:
+      - 🎯 全球直连
+      - 🚀 节点选择
+      - 🇸🇬 1-新加坡SG-HY2
+      - 🇸🇬 2-新加坡SG-HY2
+      - 🇸🇬 3-新加坡SG-HY2
+      - 🇸🇬 4-新加坡SG-HY2
+      - 🇸🇬 5-新加坡SG-HY2
+      - 🇸🇬 6-新加坡SG-HY2
+      - 🇸🇬 7-新加坡SG-HY2
+      - 🇸🇬 8-新加坡SG-HY2
+      - 🇸🇬 9-新加坡SG-HY2
+      - 🇸🇬 10-新加坡SG-HY2
+      - 🇸🇬 11-新加坡SG-HY2
+      - 🇸🇬 12-新加坡SG-HY2
+      - 🇸🇬 13-新加坡SG-HY2
+      - 🇸🇬 14-新加坡SG-HY2
+      - 🇸🇬 15-新加坡SG-HY2
+      - 🇸🇬 16-新加坡SG-HY2
+      - 🇸🇬 17-新加坡SG-HY2
+      - 🇸🇬 18-新加坡SG-HY2
+      - 🇸🇬 19-新加坡SG-HY2
+      - 🇸🇬 20-新加坡SG-HY2
+      - 🇸🇬 21-新加坡SG-HY2
+      - 🇸🇬 22-新加坡SG-HY2
+      - 🇸🇬 23-新加坡SG-HY2
+      - 🇸🇬 24-新加坡SG-HY2
+      - 🇸🇬 25-新加坡SG-HY2
+      - 🇸🇬 26-新加坡SG-HY2
+      - 🇸🇬 27-新加坡SG-HY2
+      - 🇸🇬 28-新加坡SG-HY2
+      - 🇸🇬 29-新加坡SG-HY2
+      - 🇸🇬 30-新加坡SG-HY2
+      - 🇸🇬 31-新加坡SG-HY2
+      - 🇸🇬 32-新加坡SG-HY2
+      - 🇸🇬 33-新加坡SG-HY2
+      - 🇸🇬 34-新加坡SG-HY2
+      - 🇸🇬 35-新加坡SG-HY2
+      - 🇸🇬 36-新加坡SG-HY2
+      - 🇸🇬 37-新加坡SG-HY2
+      - 🇸🇬 38-新加坡SG-HY2
+      - 🇸🇬 39-新加坡SG-HY2
+      - 🇸🇬 40-新加坡SG-HY2
+      - 🇸🇬 41-新加坡SG-HY2
+      - 🇸🇬 42-新加坡SG-HY2
+      - 🇸🇬 43-新加坡SG-HY2
+      - 🇸🇬 44-新加坡SG-HY2
+      - 🇸🇬 45-新加坡SG-HY2
+      - 🇸🇬 46-新加坡SG-HY2
+      - 🇸🇬 47-新加坡SG-HY2
+      - 🇸🇬 48-新加坡SG-HY2
+      - 🇸🇬 49-新加坡SG-HY2
+      - 🇸🇬 50-新加坡SG-HY2
+      - 🇸🇬 51-新加坡SG-HY2
+      - 🇸🇬 52-新加坡SG-HY2
+      - 🇸🇬 53-新加坡SG-HY2
+      - 🇸🇬 54-新加坡SG-HY2
+      - 🇸🇬 55-新加坡SG-HY2
+      - 🇸🇬 56-新加坡SG-HY2
+      - 🇸🇬 57-新加坡SG-HY2
+      - 🇸🇬 58-新加坡SG-HY2
+      - 🇸🇬 59-新加坡SG-HY2
+      - 🇸🇬 60-新加坡SG-HY2
+      - 🇸🇬 61-新加坡SG-HY2
+      - 🇸🇬 62-新加坡SG-HY2
+      - 🇸🇬 63-新加坡SG-HY2
+      - 🇸🇬 64-新加坡SG-HY2
+      - 🇸🇬 65-新加坡SG-HY2
+      - 🇸🇬 66-新加坡SG-HY2
+      - 🇸🇬 67-新加坡SG-HY2
+      - 🇸🇬 68-新加坡SG-HY2
+      - 🇸🇬 69-新加坡SG-HY2
+      - 🇸🇬 70-新加坡SG-HY2
+      - 🇸🇬 71-新加坡SG-HY2
+      - 🇸🇬 72-新加坡SG-HY2
+      - 🇸🇬 73-新加坡SG-HY2
+      - 🇸🇬 74-新加坡SG-HY2
+      - 🇸🇬 75-新加坡SG-HY2
+      - 🇸🇬 76-新加坡SG-HY2
+      - 🇸🇬 77-新加坡SG-HY2
+      - 🇸🇬 78-新加坡SG-HY2
+      - 🇸🇬 79-新加坡SG-HY2
+      - 🇸🇬 80-新加坡SG-HY2
+      - 🇸🇬 81-新加坡SG-HY2
+      - 🇸🇬 82-新加坡SG-HY2
+      - 🇸🇬 83-新加坡SG-HY2
+      - 🇸🇬 84-新加坡SG-HY2
+      - 🇸🇬 85-新加坡SG-HY2
+      - 🇯🇵 1-日本JP-HY2
+      - 🇯🇵 2-日本JP-HY2
+      - 🇯🇵 3-日本JP-HY2
+      - 🇯🇵 4-日本JP-HY2
+      - 🇯🇵 5-日本JP-HY2
+      - 🇯🇵 6-日本JP-HY2
+      - 🇯🇵 7-日本JP-HY2
+      - 🇯🇵 8-日本JP-HY2
+      - 🇯🇵 9-日本JP-HY2
+      - 🇯🇵 10-日本JP-HY2
+      - 🇯🇵 11-日本JP-HY2
+      - 🇯🇵 12-日本JP-HY2
+      - 🇯🇵 13-日本JP-HY2
+      - 🇯🇵 14-日本JP-HY2
+      - 🇯🇵 15-日本JP-HY2
+      - 🇯🇵 16-日本JP-HY2
+      - 🇯🇵 17-日本JP-HY2
+      - 🇯🇵 18-日本JP-HY2
+      - 🇯🇵 19-日本JP-HY2
+      - 🇯🇵 20-日本JP-HY2
+      - 🇯🇵 21-日本JP-HY2
+      - 🇯🇵 22-日本JP-HY2
+      - 🇯🇵 23-日本JP-HY2
+      - 🇯🇵 24-日本JP-HY2
+      - 🇯🇵 25-日本JP-HY2
+      - 🇯🇵 26-日本JP-HY2
+      - 🇯🇵 27-日本JP-HY2
+      - 🇯🇵 28-日本JP-HY2
+      - 🇯🇵 29-日本JP-HY2
+      - 🇯🇵 30-日本JP-HY2
+      - 🇯🇵 31-日本JP-HY2
+      - 🇯🇵 32-日本JP-HY2
+      - 🇯🇵 33-日本JP-HY2
+      - 🇯🇵 34-日本JP-HY2
+      - 🇯🇵 35-日本JP-HY2
+      - 🇯🇵 36-日本JP-HY2
+      - 🇯🇵 37-日本JP-HY2
+      - 🇯🇵 38-日本JP-HY2
+      - 🇯🇵 39-日本JP-HY2
+      - 🇯🇵 40-日本JP-HY2
+      - 🇯🇵 41-日本JP-HY2
+      - 🇯🇵 42-日本JP-HY2
+      - 🇯🇵 43-日本JP-HY2
+      - 🇯🇵 44-日本JP-HY2
+      - 🇯🇵 45-日本JP-HY2
+      - 🇯🇵 46-日本JP-HY2
+      - 🇯🇵 47-日本JP-HY2
+      - 🇯🇵 48-日本JP-HY2
+      - 🇯🇵 49-日本JP-HY2
+      - 🇯🇵 50-日本JP-HY2
+      - 🇯🇵 51-日本JP-HY2
+      - 🇯🇵 52-日本JP-HY2
+      - 🇯🇵 53-日本JP-HY2
+      - 🇯🇵 54-日本JP-HY2
+      - 🇯🇵 55-日本JP-HY2
+      - 🇯🇵 56-日本JP-HY2
+      - 🇯🇵 57-日本JP-HY2
+      - 🇯🇵 58-日本JP-HY2
+      - 🇯🇵 59-日本JP-HY2
+      - 🇯🇵 60-日本JP-HY2
+      - 🇯🇵 61-日本JP-HY2
+      - 🇯🇵 62-日本JP-HY2
+      - 🇯🇵 63-日本JP-HY2
+      - 🇯🇵 64-日本JP-HY2
+      - 🇯🇵 65-日本JP-HY2
+      - 🇯🇵 66-日本JP-HY2
+      - 🇯🇵 67-日本JP-HY2
+      - 🇯🇵 68-日本JP-HY2
+      - 🇯🇵 69-日本JP-HY2
+      - 🇯🇵 70-日本JP-HY2
+      - 🇯🇵 71-日本JP-HY2
+      - 🇯🇵 72-日本JP-HY2
+      - 🇯🇵 73-日本JP-HY2
+      - 🇯🇵 74-日本JP-HY2
+      - 🇯🇵 75-日本JP-HY2
+      - 🇯🇵 76-日本JP-HY2
+      - 🇯🇵 77-日本JP-HY2
+      - 🇯🇵 78-日本JP-HY2
+      - 🇯🇵 79-日本JP-HY2
+      - 🇯🇵 80-日本JP-HY2
+      - 🇯🇵 81-日本JP-HY2
+      - 🇯🇵 82-日本JP-HY2
+      - 🇯🇵 83-日本JP-HY2
+      - 🇯🇵 84-日本JP-HY2
+      - 🇯🇵 85-日本JP-HY2
+      - 🇰🇷 1-韩国KR-HY2
+      - 🇰🇷 2-韩国KR-HY2
+      - 🇰🇷 3-韩国KR-HY2
+      - 🇰🇷 4-韩国KR-HY2
+      - 🇰🇷 5-韩国KR-HY2
+      - 🇰🇷 6-韩国KR-HY2
+      - 🇰🇷 7-韩国KR-HY2
+      - 🇰🇷 8-韩国KR-HY2
+      - 🇰🇷 9-韩国KR-HY2
+      - 🇰🇷 10-韩国KR-HY2
+      - 🇰🇷 11-韩国KR-HY2
+      - 🇰🇷 12-韩国KR-HY2
+      - 🇰🇷 13-韩国KR-HY2
+      - 🇰🇷 14-韩国KR-HY2
+      - 🇰🇷 15-韩国KR-HY2
+      - 🇰🇷 16-韩国KR-HY2
+      - 🇰🇷 17-韩国KR-HY2
+      - 🇰🇷 18-韩国KR-HY2
+      - 🇰🇷 19-韩国KR-HY2
+      - 🇰🇷 20-韩国KR-HY2
+      - 🇰🇷 21-韩国KR-HY2
+      - 🇰🇷 22-韩国KR-HY2
+      - 🇰🇷 23-韩国KR-HY2
+      - 🇰🇷 24-韩国KR-HY2
+      - 🇰🇷 25-韩国KR-HY2
+      - 🇰🇷 26-韩国KR-HY2
+      - 🇰🇷 27-韩国KR-HY2
+      - 🇰🇷 28-韩国KR-HY2
+      - 🇰🇷 29-韩国KR-HY2
+      - 🇰🇷 30-韩国KR-HY2
+      - 🇰🇷 31-韩国KR-HY2
+      - 🇰🇷 32-韩国KR-HY2
+      - 🇰🇷 33-韩国KR-HY2
+      - 🇰🇷 34-韩国KR-HY2
+      - 🇰🇷 35-韩国KR-HY2
+      - 🇰🇷 36-韩国KR-HY2
+      - 🇰🇷 37-韩国KR-HY2
+      - 🇰🇷 38-韩国KR-HY2
+      - 🇰🇷 39-韩国KR-HY2
+      - 🇰🇷 40-韩国KR-HY2
+      - 🇰🇷 41-韩国KR-HY2
+      - 🇰🇷 42-韩国KR-HY2
+      - 🇰🇷 43-韩国KR-HY2
+      - 🇰🇷 44-韩国KR-HY2
+      - 🇰🇷 45-韩国KR-HY2
+      - 🇰🇷 46-韩国KR-HY2
+      - 🇰🇷 47-韩国KR-HY2
+      - 🇰🇷 48-韩国KR-HY2
+      - 🇰🇷 49-韩国KR-HY2
+      - 🇰🇷 50-韩国KR-HY2
+      - 🇰🇷 51-韩国KR-HY2
+      - 🇰🇷 52-韩国KR-HY2
+      - 🇰🇷 53-韩国KR-HY2
+      - 🇰🇷 54-韩国KR-HY2
+      - 🇰🇷 55-韩国KR-HY2
+      - 🇰🇷 56-韩国KR-HY2
+      - 🇰🇷 57-韩国KR-HY2
+      - 🇰🇷 58-韩国KR-HY2
+      - 🇰🇷 59-韩国KR-HY2
+      - 🇰🇷 60-韩国KR-HY2
+      - 🇰🇷 61-韩国KR-HY2
+      - 🇰🇷 62-韩国KR-HY2
+      - 🇰🇷 63-韩国KR-HY2
+      - 🇰🇷 64-韩国KR-HY2
+      - 🇰🇷 65-韩国KR-HY2
+      - 🇰🇷 66-韩国KR-HY2
+      - 🇰🇷 67-韩国KR-HY2
+      - 🇰🇷 68-韩国KR-HY2
+      - 🇰🇷 69-韩国KR-HY2
+      - 🇰🇷 70-韩国KR-HY2
+      - 🇰🇷 71-韩国KR-HY2
+      - 🇰🇷 72-韩国KR-HY2
+      - 🇰🇷 73-韩国KR-HY2
+      - 🇰🇷 74-韩国KR-HY2
+      - 🇰🇷 75-韩国KR-HY2
+      - 🇰🇷 76-韩国KR-HY2
+      - 🇰🇷 77-韩国KR-HY2
+      - 🇰🇷 78-韩国KR-HY2
+      - 🇰🇷 79-韩国KR-HY2
+      - 🇰🇷 80-韩国KR-HY2
+      - 🇰🇷 81-韩国KR-HY2
+      - 🇰🇷 82-韩国KR-HY2
+      - 🇰🇷 83-韩国KR-HY2
+      - 🇰🇷 84-韩国KR-HY2
+      - 🇰🇷 85-韩国KR-HY2
+  - name: 🍎 苹果服务
+    type: select
+    proxies:
+      - 🎯 全球直连
+      - 🚀 节点选择
+      - 🇸🇬 1-新加坡SG-HY2
+      - 🇸🇬 2-新加坡SG-HY2
+      - 🇸🇬 3-新加坡SG-HY2
+      - 🇸🇬 4-新加坡SG-HY2
+      - 🇸🇬 5-新加坡SG-HY2
+      - 🇸🇬 6-新加坡SG-HY2
+      - 🇸🇬 7-新加坡SG-HY2
+      - 🇸🇬 8-新加坡SG-HY2
+      - 🇸🇬 9-新加坡SG-HY2
+      - 🇸🇬 10-新加坡SG-HY2
+      - 🇸🇬 11-新加坡SG-HY2
+      - 🇸🇬 12-新加坡SG-HY2
+      - 🇸🇬 13-新加坡SG-HY2
+      - 🇸🇬 14-新加坡SG-HY2
+      - 🇸🇬 15-新加坡SG-HY2
+      - 🇸🇬 16-新加坡SG-HY2
+      - 🇸🇬 17-新加坡SG-HY2
+      - 🇸🇬 18-新加坡SG-HY2
+      - 🇸🇬 19-新加坡SG-HY2
+      - 🇸🇬 20-新加坡SG-HY2
+      - 🇸🇬 21-新加坡SG-HY2
+      - 🇸🇬 22-新加坡SG-HY2
+      - 🇸🇬 23-新加坡SG-HY2
+      - 🇸🇬 24-新加坡SG-HY2
+      - 🇸🇬 25-新加坡SG-HY2
+      - 🇸🇬 26-新加坡SG-HY2
+      - 🇸🇬 27-新加坡SG-HY2
+      - 🇸🇬 28-新加坡SG-HY2
+      - 🇸🇬 29-新加坡SG-HY2
+      - 🇸🇬 30-新加坡SG-HY2
+      - 🇸🇬 31-新加坡SG-HY2
+      - 🇸🇬 32-新加坡SG-HY2
+      - 🇸🇬 33-新加坡SG-HY2
+      - 🇸🇬 34-新加坡SG-HY2
+      - 🇸🇬 35-新加坡SG-HY2
+      - 🇸🇬 36-新加坡SG-HY2
+      - 🇸🇬 37-新加坡SG-HY2
+      - 🇸🇬 38-新加坡SG-HY2
+      - 🇸🇬 39-新加坡SG-HY2
+      - 🇸🇬 40-新加坡SG-HY2
+      - 🇸🇬 41-新加坡SG-HY2
+      - 🇸🇬 42-新加坡SG-HY2
+      - 🇸🇬 43-新加坡SG-HY2
+      - 🇸🇬 44-新加坡SG-HY2
+      - 🇸🇬 45-新加坡SG-HY2
+      - 🇸🇬 46-新加坡SG-HY2
+      - 🇸🇬 47-新加坡SG-HY2
+      - 🇸🇬 48-新加坡SG-HY2
+      - 🇸🇬 49-新加坡SG-HY2
+      - 🇸🇬 50-新加坡SG-HY2
+      - 🇸🇬 51-新加坡SG-HY2
+      - 🇸🇬 52-新加坡SG-HY2
+      - 🇸🇬 53-新加坡SG-HY2
+      - 🇸🇬 54-新加坡SG-HY2
+      - 🇸🇬 55-新加坡SG-HY2
+      - 🇸🇬 56-新加坡SG-HY2
+      - 🇸🇬 57-新加坡SG-HY2
+      - 🇸🇬 58-新加坡SG-HY2
+      - 🇸🇬 59-新加坡SG-HY2
+      - 🇸🇬 60-新加坡SG-HY2
+      - 🇸🇬 61-新加坡SG-HY2
+      - 🇸🇬 62-新加坡SG-HY2
+      - 🇸🇬 63-新加坡SG-HY2
+      - 🇸🇬 64-新加坡SG-HY2
+      - 🇸🇬 65-新加坡SG-HY2
+      - 🇸🇬 66-新加坡SG-HY2
+      - 🇸🇬 67-新加坡SG-HY2
+      - 🇸🇬 68-新加坡SG-HY2
+      - 🇸🇬 69-新加坡SG-HY2
+      - 🇸🇬 70-新加坡SG-HY2
+      - 🇸🇬 71-新加坡SG-HY2
+      - 🇸🇬 72-新加坡SG-HY2
+      - 🇸🇬 73-新加坡SG-HY2
+      - 🇸🇬 74-新加坡SG-HY2
+      - 🇸🇬 75-新加坡SG-HY2
+      - 🇸🇬 76-新加坡SG-HY2
+      - 🇸🇬 77-新加坡SG-HY2
+      - 🇸🇬 78-新加坡SG-HY2
+      - 🇸🇬 79-新加坡SG-HY2
+      - 🇸🇬 80-新加坡SG-HY2
+      - 🇸🇬 81-新加坡SG-HY2
+      - 🇸🇬 82-新加坡SG-HY2
+      - 🇸🇬 83-新加坡SG-HY2
+      - 🇸🇬 84-新加坡SG-HY2
+      - 🇸🇬 85-新加坡SG-HY2
+      - 🇯🇵 1-日本JP-HY2
+      - 🇯🇵 2-日本JP-HY2
+      - 🇯🇵 3-日本JP-HY2
+      - 🇯🇵 4-日本JP-HY2
+      - 🇯🇵 5-日本JP-HY2
+      - 🇯🇵 6-日本JP-HY2
+      - 🇯🇵 7-日本JP-HY2
+      - 🇯🇵 8-日本JP-HY2
+      - 🇯🇵 9-日本JP-HY2
+      - 🇯🇵 10-日本JP-HY2
+      - 🇯🇵 11-日本JP-HY2
+      - 🇯🇵 12-日本JP-HY2
+      - 🇯🇵 13-日本JP-HY2
+      - 🇯🇵 14-日本JP-HY2
+      - 🇯🇵 15-日本JP-HY2
+      - 🇯🇵 16-日本JP-HY2
+      - 🇯🇵 17-日本JP-HY2
+      - 🇯🇵 18-日本JP-HY2
+      - 🇯🇵 19-日本JP-HY2
+      - 🇯🇵 20-日本JP-HY2
+      - 🇯🇵 21-日本JP-HY2
+      - 🇯🇵 22-日本JP-HY2
+      - 🇯🇵 23-日本JP-HY2
+      - 🇯🇵 24-日本JP-HY2
+      - 🇯🇵 25-日本JP-HY2
+      - 🇯🇵 26-日本JP-HY2
+      - 🇯🇵 27-日本JP-HY2
+      - 🇯🇵 28-日本JP-HY2
+      - 🇯🇵 29-日本JP-HY2
+      - 🇯🇵 30-日本JP-HY2
+      - 🇯🇵 31-日本JP-HY2
+      - 🇯🇵 32-日本JP-HY2
+      - 🇯🇵 33-日本JP-HY2
+      - 🇯🇵 34-日本JP-HY2
+      - 🇯🇵 35-日本JP-HY2
+      - 🇯🇵 36-日本JP-HY2
+      - 🇯🇵 37-日本JP-HY2
+      - 🇯🇵 38-日本JP-HY2
+      - 🇯🇵 39-日本JP-HY2
+      - 🇯🇵 40-日本JP-HY2
+      - 🇯🇵 41-日本JP-HY2
+      - 🇯🇵 42-日本JP-HY2
+      - 🇯🇵 43-日本JP-HY2
+      - 🇯🇵 44-日本JP-HY2
+      - 🇯🇵 45-日本JP-HY2
+      - 🇯🇵 46-日本JP-HY2
+      - 🇯🇵 47-日本JP-HY2
+      - 🇯🇵 48-日本JP-HY2
+      - 🇯🇵 49-日本JP-HY2
+      - 🇯🇵 50-日本JP-HY2
+      - 🇯🇵 51-日本JP-HY2
+      - 🇯🇵 52-日本JP-HY2
+      - 🇯🇵 53-日本JP-HY2
+      - 🇯🇵 54-日本JP-HY2
+      - 🇯🇵 55-日本JP-HY2
+      - 🇯🇵 56-日本JP-HY2
+      - 🇯🇵 57-日本JP-HY2
+      - 🇯🇵 58-日本JP-HY2
+      - 🇯🇵 59-日本JP-HY2
+      - 🇯🇵 60-日本JP-HY2
+      - 🇯🇵 61-日本JP-HY2
+      - 🇯🇵 62-日本JP-HY2
+      - 🇯🇵 63-日本JP-HY2
+      - 🇯🇵 64-日本JP-HY2
+      - 🇯🇵 65-日本JP-HY2
+      - 🇯🇵 66-日本JP-HY2
+      - 🇯🇵 67-日本JP-HY2
+      - 🇯🇵 68-日本JP-HY2
+      - 🇯🇵 69-日本JP-HY2
+      - 🇯🇵 70-日本JP-HY2
+      - 🇯🇵 71-日本JP-HY2
+      - 🇯🇵 72-日本JP-HY2
+      - 🇯🇵 73-日本JP-HY2
+      - 🇯🇵 74-日本JP-HY2
+      - 🇯🇵 75-日本JP-HY2
+      - 🇯🇵 76-日本JP-HY2
+      - 🇯🇵 77-日本JP-HY2
+      - 🇯🇵 78-日本JP-HY2
+      - 🇯🇵 79-日本JP-HY2
+      - 🇯🇵 80-日本JP-HY2
+      - 🇯🇵 81-日本JP-HY2
+      - 🇯🇵 82-日本JP-HY2
+      - 🇯🇵 83-日本JP-HY2
+      - 🇯🇵 84-日本JP-HY2
+      - 🇯🇵 85-日本JP-HY2
+      - 🇰🇷 1-韩国KR-HY2
+      - 🇰🇷 2-韩国KR-HY2
+      - 🇰🇷 3-韩国KR-HY2
+      - 🇰🇷 4-韩国KR-HY2
+      - 🇰🇷 5-韩国KR-HY2
+      - 🇰🇷 6-韩国KR-HY2
+      - 🇰🇷 7-韩国KR-HY2
+      - 🇰🇷 8-韩国KR-HY2
+      - 🇰🇷 9-韩国KR-HY2
+      - 🇰🇷 10-韩国KR-HY2
+      - 🇰🇷 11-韩国KR-HY2
+      - 🇰🇷 12-韩国KR-HY2
+      - 🇰🇷 13-韩国KR-HY2
+      - 🇰🇷 14-韩国KR-HY2
+      - 🇰🇷 15-韩国KR-HY2
+      - 🇰🇷 16-韩国KR-HY2
+      - 🇰🇷 17-韩国KR-HY2
+      - 🇰🇷 18-韩国KR-HY2
+      - 🇰🇷 19-韩国KR-HY2
+      - 🇰🇷 20-韩国KR-HY2
+      - 🇰🇷 21-韩国KR-HY2
+      - 🇰🇷 22-韩国KR-HY2
+      - 🇰🇷 23-韩国KR-HY2
+      - 🇰🇷 24-韩国KR-HY2
+      - 🇰🇷 25-韩国KR-HY2
+      - 🇰🇷 26-韩国KR-HY2
+      - 🇰🇷 27-韩国KR-HY2
+      - 🇰🇷 28-韩国KR-HY2
+      - 🇰🇷 29-韩国KR-HY2
+      - 🇰🇷 30-韩国KR-HY2
+      - 🇰🇷 31-韩国KR-HY2
+      - 🇰🇷 32-韩国KR-HY2
+      - 🇰🇷 33-韩国KR-HY2
+      - 🇰🇷 34-韩国KR-HY2
+      - 🇰🇷 35-韩国KR-HY2
+      - 🇰🇷 36-韩国KR-HY2
+      - 🇰🇷 37-韩国KR-HY2
+      - 🇰🇷 38-韩国KR-HY2
+      - 🇰🇷 39-韩国KR-HY2
+      - 🇰🇷 40-韩国KR-HY2
+      - 🇰🇷 41-韩国KR-HY2
+      - 🇰🇷 42-韩国KR-HY2
+      - 🇰🇷 43-韩国KR-HY2
+      - 🇰🇷 44-韩国KR-HY2
+      - 🇰🇷 45-韩国KR-HY2
+      - 🇰🇷 46-韩国KR-HY2
+      - 🇰🇷 47-韩国KR-HY2
+      - 🇰🇷 48-韩国KR-HY2
+      - 🇰🇷 49-韩国KR-HY2
+      - 🇰🇷 50-韩国KR-HY2
+      - 🇰🇷 51-韩国KR-HY2
+      - 🇰🇷 52-韩国KR-HY2
+      - 🇰🇷 53-韩国KR-HY2
+      - 🇰🇷 54-韩国KR-HY2
+      - 🇰🇷 55-韩国KR-HY2
+      - 🇰🇷 56-韩国KR-HY2
+      - 🇰🇷 57-韩国KR-HY2
+      - 🇰🇷 58-韩国KR-HY2
+      - 🇰🇷 59-韩国KR-HY2
+      - 🇰🇷 60-韩国KR-HY2
+      - 🇰🇷 61-韩国KR-HY2
+      - 🇰🇷 62-韩国KR-HY2
+      - 🇰🇷 63-韩国KR-HY2
+      - 🇰🇷 64-韩国KR-HY2
+      - 🇰🇷 65-韩国KR-HY2
+      - 🇰🇷 66-韩国KR-HY2
+      - 🇰🇷 67-韩国KR-HY2
+      - 🇰🇷 68-韩国KR-HY2
+      - 🇰🇷 69-韩国KR-HY2
+      - 🇰🇷 70-韩国KR-HY2
+      - 🇰🇷 71-韩国KR-HY2
+      - 🇰🇷 72-韩国KR-HY2
+      - 🇰🇷 73-韩国KR-HY2
+      - 🇰🇷 74-韩国KR-HY2
+      - 🇰🇷 75-韩国KR-HY2
+      - 🇰🇷 76-韩国KR-HY2
+      - 🇰🇷 77-韩国KR-HY2
+      - 🇰🇷 78-韩国KR-HY2
+      - 🇰🇷 79-韩国KR-HY2
+      - 🇰🇷 80-韩国KR-HY2
+      - 🇰🇷 81-韩国KR-HY2
+      - 🇰🇷 82-韩国KR-HY2
+      - 🇰🇷 83-韩国KR-HY2
+      - 🇰🇷 84-韩国KR-HY2
+      - 🇰🇷 85-韩国KR-HY2
+  - name: 📦 PikPak
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+  - name: 🤖 OpenAI
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - 🇸🇬 1-新加坡SG-HY2
+      - 🇸🇬 2-新加坡SG-HY2
+      - 🇸🇬 3-新加坡SG-HY2
+      - 🇸🇬 4-新加坡SG-HY2
+      - 🇸🇬 5-新加坡SG-HY2
+      - 🇸🇬 6-新加坡SG-HY2
+      - 🇸🇬 7-新加坡SG-HY2
+      - 🇸🇬 8-新加坡SG-HY2
+      - 🇸🇬 9-新加坡SG-HY2
+      - 🇸🇬 10-新加坡SG-HY2
+      - 🇸🇬 11-新加坡SG-HY2
+      - 🇸🇬 12-新加坡SG-HY2
+      - 🇸🇬 13-新加坡SG-HY2
+      - 🇸🇬 14-新加坡SG-HY2
+      - 🇸🇬 15-新加坡SG-HY2
+      - 🇸🇬 16-新加坡SG-HY2
+      - 🇸🇬 17-新加坡SG-HY2
+      - 🇸🇬 18-新加坡SG-HY2
+      - 🇸🇬 19-新加坡SG-HY2
+      - 🇸🇬 20-新加坡SG-HY2
+      - 🇸🇬 21-新加坡SG-HY2
+      - 🇸🇬 22-新加坡SG-HY2
+      - 🇸🇬 23-新加坡SG-HY2
+      - 🇸🇬 24-新加坡SG-HY2
+      - 🇸🇬 25-新加坡SG-HY2
+      - 🇸🇬 26-新加坡SG-HY2
+      - 🇸🇬 27-新加坡SG-HY2
+      - 🇸🇬 28-新加坡SG-HY2
+      - 🇸🇬 29-新加坡SG-HY2
+      - 🇸🇬 30-新加坡SG-HY2
+      - 🇸🇬 31-新加坡SG-HY2
+      - 🇸🇬 32-新加坡SG-HY2
+      - 🇸🇬 33-新加坡SG-HY2
+      - 🇸🇬 34-新加坡SG-HY2
+      - 🇸🇬 35-新加坡SG-HY2
+      - 🇸🇬 36-新加坡SG-HY2
+      - 🇸🇬 37-新加坡SG-HY2
+      - 🇸🇬 38-新加坡SG-HY2
+      - 🇸🇬 39-新加坡SG-HY2
+      - 🇸🇬 40-新加坡SG-HY2
+      - 🇸🇬 41-新加坡SG-HY2
+      - 🇸🇬 42-新加坡SG-HY2
+      - 🇸🇬 43-新加坡SG-HY2
+      - 🇸🇬 44-新加坡SG-HY2
+      - 🇸🇬 45-新加坡SG-HY2
+      - 🇸🇬 46-新加坡SG-HY2
+      - 🇸🇬 47-新加坡SG-HY2
+      - 🇸🇬 48-新加坡SG-HY2
+      - 🇸🇬 49-新加坡SG-HY2
+      - 🇸🇬 50-新加坡SG-HY2
+      - 🇸🇬 51-新加坡SG-HY2
+      - 🇸🇬 52-新加坡SG-HY2
+      - 🇸🇬 53-新加坡SG-HY2
+      - 🇸🇬 54-新加坡SG-HY2
+      - 🇸🇬 55-新加坡SG-HY2
+      - 🇸🇬 56-新加坡SG-HY2
+      - 🇸🇬 57-新加坡SG-HY2
+      - 🇸🇬 58-新加坡SG-HY2
+      - 🇸🇬 59-新加坡SG-HY2
+      - 🇸🇬 60-新加坡SG-HY2
+      - 🇸🇬 61-新加坡SG-HY2
+      - 🇸🇬 62-新加坡SG-HY2
+      - 🇸🇬 63-新加坡SG-HY2
+      - 🇸🇬 64-新加坡SG-HY2
+      - 🇸🇬 65-新加坡SG-HY2
+      - 🇸🇬 66-新加坡SG-HY2
+      - 🇸🇬 67-新加坡SG-HY2
+      - 🇸🇬 68-新加坡SG-HY2
+      - 🇸🇬 69-新加坡SG-HY2
+      - 🇸🇬 70-新加坡SG-HY2
+      - 🇸🇬 71-新加坡SG-HY2
+      - 🇸🇬 72-新加坡SG-HY2
+      - 🇸🇬 73-新加坡SG-HY2
+      - 🇸🇬 74-新加坡SG-HY2
+      - 🇸🇬 75-新加坡SG-HY2
+      - 🇸🇬 76-新加坡SG-HY2
+      - 🇸🇬 77-新加坡SG-HY2
+      - 🇸🇬 78-新加坡SG-HY2
+      - 🇸🇬 79-新加坡SG-HY2
+      - 🇸🇬 80-新加坡SG-HY2
+      - 🇸🇬 81-新加坡SG-HY2
+      - 🇸🇬 82-新加坡SG-HY2
+      - 🇸🇬 83-新加坡SG-HY2
+      - 🇸🇬 84-新加坡SG-HY2
+      - 🇸🇬 85-新加坡SG-HY2
+      - 🇯🇵 1-日本JP-HY2
+      - 🇯🇵 2-日本JP-HY2
+      - 🇯🇵 3-日本JP-HY2
+      - 🇯🇵 4-日本JP-HY2
+      - 🇯🇵 5-日本JP-HY2
+      - 🇯🇵 6-日本JP-HY2
+      - 🇯🇵 7-日本JP-HY2
+      - 🇯🇵 8-日本JP-HY2
+      - 🇯🇵 9-日本JP-HY2
+      - 🇯🇵 10-日本JP-HY2
+      - 🇯🇵 11-日本JP-HY2
+      - 🇯🇵 12-日本JP-HY2
+      - 🇯🇵 13-日本JP-HY2
+      - 🇯🇵 14-日本JP-HY2
+      - 🇯🇵 15-日本JP-HY2
+      - 🇯🇵 16-日本JP-HY2
+      - 🇯🇵 17-日本JP-HY2
+      - 🇯🇵 18-日本JP-HY2
+      - 🇯🇵 19-日本JP-HY2
+      - 🇯🇵 20-日本JP-HY2
+      - 🇯🇵 21-日本JP-HY2
+      - 🇯🇵 22-日本JP-HY2
+      - 🇯🇵 23-日本JP-HY2
+      - 🇯🇵 24-日本JP-HY2
+      - 🇯🇵 25-日本JP-HY2
+      - 🇯🇵 26-日本JP-HY2
+      - 🇯🇵 27-日本JP-HY2
+      - 🇯🇵 28-日本JP-HY2
+      - 🇯🇵 29-日本JP-HY2
+      - 🇯🇵 30-日本JP-HY2
+      - 🇯🇵 31-日本JP-HY2
+      - 🇯🇵 32-日本JP-HY2
+      - 🇯🇵 33-日本JP-HY2
+      - 🇯🇵 34-日本JP-HY2
+      - 🇯🇵 35-日本JP-HY2
+      - 🇯🇵 36-日本JP-HY2
+      - 🇯🇵 37-日本JP-HY2
+      - 🇯🇵 38-日本JP-HY2
+      - 🇯🇵 39-日本JP-HY2
+      - 🇯🇵 40-日本JP-HY2
+      - 🇯🇵 41-日本JP-HY2
+      - 🇯🇵 42-日本JP-HY2
+      - 🇯🇵 43-日本JP-HY2
+      - 🇯🇵 44-日本JP-HY2
+      - 🇯🇵 45-日本JP-HY2
+      - 🇯🇵 46-日本JP-HY2
+      - 🇯🇵 47-日本JP-HY2
+      - 🇯🇵 48-日本JP-HY2
+      - 🇯🇵 49-日本JP-HY2
+      - 🇯🇵 50-日本JP-HY2
+      - 🇯🇵 51-日本JP-HY2
+      - 🇯🇵 52-日本JP-HY2
+      - 🇯🇵 53-日本JP-HY2
+      - 🇯🇵 54-日本JP-HY2
+      - 🇯🇵 55-日本JP-HY2
+      - 🇯🇵 56-日本JP-HY2
+      - 🇯🇵 57-日本JP-HY2
+      - 🇯🇵 58-日本JP-HY2
+      - 🇯🇵 59-日本JP-HY2
+      - 🇯🇵 60-日本JP-HY2
+      - 🇯🇵 61-日本JP-HY2
+      - 🇯🇵 62-日本JP-HY2
+      - 🇯🇵 63-日本JP-HY2
+      - 🇯🇵 64-日本JP-HY2
+      - 🇯🇵 65-日本JP-HY2
+      - 🇯🇵 66-日本JP-HY2
+      - 🇯🇵 67-日本JP-HY2
+      - 🇯🇵 68-日本JP-HY2
+      - 🇯🇵 69-日本JP-HY2
+      - 🇯🇵 70-日本JP-HY2
+      - 🇯🇵 71-日本JP-HY2
+      - 🇯🇵 72-日本JP-HY2
+      - 🇯🇵 73-日本JP-HY2
+      - 🇯🇵 74-日本JP-HY2
+      - 🇯🇵 75-日本JP-HY2
+      - 🇯🇵 76-日本JP-HY2
+      - 🇯🇵 77-日本JP-HY2
+      - 🇯🇵 78-日本JP-HY2
+      - 🇯🇵 79-日本JP-HY2
+      - 🇯🇵 80-日本JP-HY2
+      - 🇯🇵 81-日本JP-HY2
+      - 🇯🇵 82-日本JP-HY2
+      - 🇯🇵 83-日本JP-HY2
+      - 🇯🇵 84-日本JP-HY2
+      - 🇯🇵 85-日本JP-HY2
+      - 🇰🇷 1-韩国KR-HY2
+      - 🇰🇷 2-韩国KR-HY2
+      - 🇰🇷 3-韩国KR-HY2
+      - 🇰🇷 4-韩国KR-HY2
+      - 🇰🇷 5-韩国KR-HY2
+      - 🇰🇷 6-韩国KR-HY2
+      - 🇰🇷 7-韩国KR-HY2
+      - 🇰🇷 8-韩国KR-HY2
+      - 🇰🇷 9-韩国KR-HY2
+      - 🇰🇷 10-韩国KR-HY2
+      - 🇰🇷 11-韩国KR-HY2
+      - 🇰🇷 12-韩国KR-HY2
+      - 🇰🇷 13-韩国KR-HY2
+      - 🇰🇷 14-韩国KR-HY2
+      - 🇰🇷 15-韩国KR-HY2
+      - 🇰🇷 16-韩国KR-HY2
+      - 🇰🇷 17-韩国KR-HY2
+      - 🇰🇷 18-韩国KR-HY2
+      - 🇰🇷 19-韩国KR-HY2
+      - 🇰🇷 20-韩国KR-HY2
+      - 🇰🇷 21-韩国KR-HY2
+      - 🇰🇷 22-韩国KR-HY2
+      - 🇰🇷 23-韩国KR-HY2
+      - 🇰🇷 24-韩国KR-HY2
+      - 🇰🇷 25-韩国KR-HY2
+      - 🇰🇷 26-韩国KR-HY2
+      - 🇰🇷 27-韩国KR-HY2
+      - 🇰🇷 28-韩国KR-HY2
+      - 🇰🇷 29-韩国KR-HY2
+      - 🇰🇷 30-韩国KR-HY2
+      - 🇰🇷 31-韩国KR-HY2
+      - 🇰🇷 32-韩国KR-HY2
+      - 🇰🇷 33-韩国KR-HY2
+      - 🇰🇷 34-韩国KR-HY2
+      - 🇰🇷 35-韩国KR-HY2
+      - 🇰🇷 36-韩国KR-HY2
+      - 🇰🇷 37-韩国KR-HY2
+      - 🇰🇷 38-韩国KR-HY2
+      - 🇰🇷 39-韩国KR-HY2
+      - 🇰🇷 40-韩国KR-HY2
+      - 🇰🇷 41-韩国KR-HY2
+      - 🇰🇷 42-韩国KR-HY2
+      - 🇰🇷 43-韩国KR-HY2
+      - 🇰🇷 44-韩国KR-HY2
+      - 🇰🇷 45-韩国KR-HY2
+      - 🇰🇷 46-韩国KR-HY2
+      - 🇰🇷 47-韩国KR-HY2
+      - 🇰🇷 48-韩国KR-HY2
+      - 🇰🇷 49-韩国KR-HY2
+      - 🇰🇷 50-韩国KR-HY2
+      - 🇰🇷 51-韩国KR-HY2
+      - 🇰🇷 52-韩国KR-HY2
+      - 🇰🇷 53-韩国KR-HY2
+      - 🇰🇷 54-韩国KR-HY2
+      - 🇰🇷 55-韩国KR-HY2
+      - 🇰🇷 56-韩国KR-HY2
+      - 🇰🇷 57-韩国KR-HY2
+      - 🇰🇷 58-韩国KR-HY2
+      - 🇰🇷 59-韩国KR-HY2
+      - 🇰🇷 60-韩国KR-HY2
+      - 🇰🇷 61-韩国KR-HY2
+      - 🇰🇷 62-韩国KR-HY2
+      - 🇰🇷 63-韩国KR-HY2
+      - 🇰🇷 64-韩国KR-HY2
+      - 🇰🇷 65-韩国KR-HY2
+      - 🇰🇷 66-韩国KR-HY2
+      - 🇰🇷 67-韩国KR-HY2
+      - 🇰🇷 68-韩国KR-HY2
+      - 🇰🇷 69-韩国KR-HY2
+      - 🇰🇷 70-韩国KR-HY2
+      - 🇰🇷 71-韩国KR-HY2
+      - 🇰🇷 72-韩国KR-HY2
+      - 🇰🇷 73-韩国KR-HY2
+      - 🇰🇷 74-韩国KR-HY2
+      - 🇰🇷 75-韩国KR-HY2
+      - 🇰🇷 76-韩国KR-HY2
+      - 🇰🇷 77-韩国KR-HY2
+      - 🇰🇷 78-韩国KR-HY2
+      - 🇰🇷 79-韩国KR-HY2
+      - 🇰🇷 80-韩国KR-HY2
+      - 🇰🇷 81-韩国KR-HY2
+      - 🇰🇷 82-韩国KR-HY2
+      - 🇰🇷 83-韩国KR-HY2
+      - 🇰🇷 84-韩国KR-HY2
+      - 🇰🇷 85-韩国KR-HY2
+  - name: 🐟 漏网之鱼
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - 🇸🇬 1-新加坡SG-HY2
+      - 🇸🇬 2-新加坡SG-HY2
+      - 🇸🇬 3-新加坡SG-HY2
+      - 🇸🇬 4-新加坡SG-HY2
+      - 🇸🇬 5-新加坡SG-HY2
+      - 🇸🇬 6-新加坡SG-HY2
+      - 🇸🇬 7-新加坡SG-HY2
+      - 🇸🇬 8-新加坡SG-HY2
+      - 🇸🇬 9-新加坡SG-HY2
+      - 🇸🇬 10-新加坡SG-HY2
+      - 🇸🇬 11-新加坡SG-HY2
+      - 🇸🇬 12-新加坡SG-HY2
+      - 🇸🇬 13-新加坡SG-HY2
+      - 🇸🇬 14-新加坡SG-HY2
+      - 🇸🇬 15-新加坡SG-HY2
+      - 🇸🇬 16-新加坡SG-HY2
+      - 🇸🇬 17-新加坡SG-HY2
+      - 🇸🇬 18-新加坡SG-HY2
+      - 🇸🇬 19-新加坡SG-HY2
+      - 🇸🇬 20-新加坡SG-HY2
+      - 🇸🇬 21-新加坡SG-HY2
+      - 🇸🇬 22-新加坡SG-HY2
+      - 🇸🇬 23-新加坡SG-HY2
+      - 🇸🇬 24-新加坡SG-HY2
+      - 🇸🇬 25-新加坡SG-HY2
+      - 🇸🇬 26-新加坡SG-HY2
+      - 🇸🇬 27-新加坡SG-HY2
+      - 🇸🇬 28-新加坡SG-HY2
+      - 🇸🇬 29-新加坡SG-HY2
+      - 🇸🇬 30-新加坡SG-HY2
+      - 🇸🇬 31-新加坡SG-HY2
+      - 🇸🇬 32-新加坡SG-HY2
+      - 🇸🇬 33-新加坡SG-HY2
+      - 🇸🇬 34-新加坡SG-HY2
+      - 🇸🇬 35-新加坡SG-HY2
+      - 🇸🇬 36-新加坡SG-HY2
+      - 🇸🇬 37-新加坡SG-HY2
+      - 🇸🇬 38-新加坡SG-HY2
+      - 🇸🇬 39-新加坡SG-HY2
+      - 🇸🇬 40-新加坡SG-HY2
+      - 🇸🇬 41-新加坡SG-HY2
+      - 🇸🇬 42-新加坡SG-HY2
+      - 🇸🇬 43-新加坡SG-HY2
+      - 🇸🇬 44-新加坡SG-HY2
+      - 🇸🇬 45-新加坡SG-HY2
+      - 🇸🇬 46-新加坡SG-HY2
+      - 🇸🇬 47-新加坡SG-HY2
+      - 🇸🇬 48-新加坡SG-HY2
+      - 🇸🇬 49-新加坡SG-HY2
+      - 🇸🇬 50-新加坡SG-HY2
+      - 🇸🇬 51-新加坡SG-HY2
+      - 🇸🇬 52-新加坡SG-HY2
+      - 🇸🇬 53-新加坡SG-HY2
+      - 🇸🇬 54-新加坡SG-HY2
+      - 🇸🇬 55-新加坡SG-HY2
+      - 🇸🇬 56-新加坡SG-HY2
+      - 🇸🇬 57-新加坡SG-HY2
+      - 🇸🇬 58-新加坡SG-HY2
+      - 🇸🇬 59-新加坡SG-HY2
+      - 🇸🇬 60-新加坡SG-HY2
+      - 🇸🇬 61-新加坡SG-HY2
+      - 🇸🇬 62-新加坡SG-HY2
+      - 🇸🇬 63-新加坡SG-HY2
+      - 🇸🇬 64-新加坡SG-HY2
+      - 🇸🇬 65-新加坡SG-HY2
+      - 🇸🇬 66-新加坡SG-HY2
+      - 🇸🇬 67-新加坡SG-HY2
+      - 🇸🇬 68-新加坡SG-HY2
+      - 🇸🇬 69-新加坡SG-HY2
+      - 🇸🇬 70-新加坡SG-HY2
+      - 🇸🇬 71-新加坡SG-HY2
+      - 🇸🇬 72-新加坡SG-HY2
+      - 🇸🇬 73-新加坡SG-HY2
+      - 🇸🇬 74-新加坡SG-HY2
+      - 🇸🇬 75-新加坡SG-HY2
+      - 🇸🇬 76-新加坡SG-HY2
+      - 🇸🇬 77-新加坡SG-HY2
+      - 🇸🇬 78-新加坡SG-HY2
+      - 🇸🇬 79-新加坡SG-HY2
+      - 🇸🇬 80-新加坡SG-HY2
+      - 🇸🇬 81-新加坡SG-HY2
+      - 🇸🇬 82-新加坡SG-HY2
+      - 🇸🇬 83-新加坡SG-HY2
+      - 🇸🇬 84-新加坡SG-HY2
+      - 🇸🇬 85-新加坡SG-HY2
+      - 🇯🇵 1-日本JP-HY2
+      - 🇯🇵 2-日本JP-HY2
+      - 🇯🇵 3-日本JP-HY2
+      - 🇯🇵 4-日本JP-HY2
+      - 🇯🇵 5-日本JP-HY2
+      - 🇯🇵 6-日本JP-HY2
+      - 🇯🇵 7-日本JP-HY2
+      - 🇯🇵 8-日本JP-HY2
+      - 🇯🇵 9-日本JP-HY2
+      - 🇯🇵 10-日本JP-HY2
+      - 🇯🇵 11-日本JP-HY2
+      - 🇯🇵 12-日本JP-HY2
+      - 🇯🇵 13-日本JP-HY2
+      - 🇯🇵 14-日本JP-HY2
+      - 🇯🇵 15-日本JP-HY2
+      - 🇯🇵 16-日本JP-HY2
+      - 🇯🇵 17-日本JP-HY2
+      - 🇯🇵 18-日本JP-HY2
+      - 🇯🇵 19-日本JP-HY2
+      - 🇯🇵 20-日本JP-HY2
+      - 🇯🇵 21-日本JP-HY2
+      - 🇯🇵 22-日本JP-HY2
+      - 🇯🇵 23-日本JP-HY2
+      - 🇯🇵 24-日本JP-HY2
+      - 🇯🇵 25-日本JP-HY2
+      - 🇯🇵 26-日本JP-HY2
+      - 🇯🇵 27-日本JP-HY2
+      - 🇯🇵 28-日本JP-HY2
+      - 🇯🇵 29-日本JP-HY2
+      - 🇯🇵 30-日本JP-HY2
+      - 🇯🇵 31-日本JP-HY2
+      - 🇯🇵 32-日本JP-HY2
+      - 🇯🇵 33-日本JP-HY2
+      - 🇯🇵 34-日本JP-HY2
+      - 🇯🇵 35-日本JP-HY2
+      - 🇯🇵 36-日本JP-HY2
+      - 🇯🇵 37-日本JP-HY2
+      - 🇯🇵 38-日本JP-HY2
+      - 🇯🇵 39-日本JP-HY2
+      - 🇯🇵 40-日本JP-HY2
+      - 🇯🇵 41-日本JP-HY2
+      - 🇯🇵 42-日本JP-HY2
+      - 🇯🇵 43-日本JP-HY2
+      - 🇯🇵 44-日本JP-HY2
+      - 🇯🇵 45-日本JP-HY2
+      - 🇯🇵 46-日本JP-HY2
+      - 🇯🇵 47-日本JP-HY2
+      - 🇯🇵 48-日本JP-HY2
+      - 🇯🇵 49-日本JP-HY2
+      - 🇯🇵 50-日本JP-HY2
+      - 🇯🇵 51-日本JP-HY2
+      - 🇯🇵 52-日本JP-HY2
+      - 🇯🇵 53-日本JP-HY2
+      - 🇯🇵 54-日本JP-HY2
+      - 🇯🇵 55-日本JP-HY2
+      - 🇯🇵 56-日本JP-HY2
+      - 🇯🇵 57-日本JP-HY2
+      - 🇯🇵 58-日本JP-HY2
+      - 🇯🇵 59-日本JP-HY2
+      - 🇯🇵 60-日本JP-HY2
+      - 🇯🇵 61-日本JP-HY2
+      - 🇯🇵 62-日本JP-HY2
+      - 🇯🇵 63-日本JP-HY2
+      - 🇯🇵 64-日本JP-HY2
+      - 🇯🇵 65-日本JP-HY2
+      - 🇯🇵 66-日本JP-HY2
+      - 🇯🇵 67-日本JP-HY2
+      - 🇯🇵 68-日本JP-HY2
+      - 🇯🇵 69-日本JP-HY2
+      - 🇯🇵 70-日本JP-HY2
+      - 🇯🇵 71-日本JP-HY2
+      - 🇯🇵 72-日本JP-HY2
+      - 🇯🇵 73-日本JP-HY2
+      - 🇯🇵 74-日本JP-HY2
+      - 🇯🇵 75-日本JP-HY2
+      - 🇯🇵 76-日本JP-HY2
+      - 🇯🇵 77-日本JP-HY2
+      - 🇯🇵 78-日本JP-HY2
+      - 🇯🇵 79-日本JP-HY2
+      - 🇯🇵 80-日本JP-HY2
+      - 🇯🇵 81-日本JP-HY2
+      - 🇯🇵 82-日本JP-HY2
+      - 🇯🇵 83-日本JP-HY2
+      - 🇯🇵 84-日本JP-HY2
+      - 🇯🇵 85-日本JP-HY2
+      - 🇰🇷 1-韩国KR-HY2
+      - 🇰🇷 2-韩国KR-HY2
+      - 🇰🇷 3-韩国KR-HY2
+      - 🇰🇷 4-韩国KR-HY2
+      - 🇰🇷 5-韩国KR-HY2
+      - 🇰🇷 6-韩国KR-HY2
+      - 🇰🇷 7-韩国KR-HY2
+      - 🇰🇷 8-韩国KR-HY2
+      - 🇰🇷 9-韩国KR-HY2
+      - 🇰🇷 10-韩国KR-HY2
+      - 🇰🇷 11-韩国KR-HY2
+      - 🇰🇷 12-韩国KR-HY2
+      - 🇰🇷 13-韩国KR-HY2
+      - 🇰🇷 14-韩国KR-HY2
+      - 🇰🇷 15-韩国KR-HY2
+      - 🇰🇷 16-韩国KR-HY2
+      - 🇰🇷 17-韩国KR-HY2
+      - 🇰🇷 18-韩国KR-HY2
+      - 🇰🇷 19-韩国KR-HY2
+      - 🇰🇷 20-韩国KR-HY2
+      - 🇰🇷 21-韩国KR-HY2
+      - 🇰🇷 22-韩国KR-HY2
+      - 🇰🇷 23-韩国KR-HY2
+      - 🇰🇷 24-韩国KR-HY2
+      - 🇰🇷 25-韩国KR-HY2
+      - 🇰🇷 26-韩国KR-HY2
+      - 🇰🇷 27-韩国KR-HY2
+      - 🇰🇷 28-韩国KR-HY2
+      - 🇰🇷 29-韩国KR-HY2
+      - 🇰🇷 30-韩国KR-HY2
+      - 🇰🇷 31-韩国KR-HY2
+      - 🇰🇷 32-韩国KR-HY2
+      - 🇰🇷 33-韩国KR-HY2
+      - 🇰🇷 34-韩国KR-HY2
+      - 🇰🇷 35-韩国KR-HY2
+      - 🇰🇷 36-韩国KR-HY2
+      - 🇰🇷 37-韩国KR-HY2
+      - 🇰🇷 38-韩国KR-HY2
+      - 🇰🇷 39-韩国KR-HY2
+      - 🇰🇷 40-韩国KR-HY2
+      - 🇰🇷 41-韩国KR-HY2
+      - 🇰🇷 42-韩国KR-HY2
+      - 🇰🇷 43-韩国KR-HY2
+      - 🇰🇷 44-韩国KR-HY2
+      - 🇰🇷 45-韩国KR-HY2
+      - 🇰🇷 46-韩国KR-HY2
+      - 🇰🇷 47-韩国KR-HY2
+      - 🇰🇷 48-韩国KR-HY2
+      - 🇰🇷 49-韩国KR-HY2
+      - 🇰🇷 50-韩国KR-HY2
+      - 🇰🇷 51-韩国KR-HY2
+      - 🇰🇷 52-韩国KR-HY2
+      - 🇰🇷 53-韩国KR-HY2
+      - 🇰🇷 54-韩国KR-HY2
+      - 🇰🇷 55-韩国KR-HY2
+      - 🇰🇷 56-韩国KR-HY2
+      - 🇰🇷 57-韩国KR-HY2
+      - 🇰🇷 58-韩国KR-HY2
+      - 🇰🇷 59-韩国KR-HY2
+      - 🇰🇷 60-韩国KR-HY2
+      - 🇰🇷 61-韩国KR-HY2
+      - 🇰🇷 62-韩国KR-HY2
+      - 🇰🇷 63-韩国KR-HY2
+      - 🇰🇷 64-韩国KR-HY2
+      - 🇰🇷 65-韩国KR-HY2
+      - 🇰🇷 66-韩国KR-HY2
+      - 🇰🇷 67-韩国KR-HY2
+      - 🇰🇷 68-韩国KR-HY2
+      - 🇰🇷 69-韩国KR-HY2
+      - 🇰🇷 70-韩国KR-HY2
+      - 🇰🇷 71-韩国KR-HY2
+      - 🇰🇷 72-韩国KR-HY2
+      - 🇰🇷 73-韩国KR-HY2
+      - 🇰🇷 74-韩国KR-HY2
+      - 🇰🇷 75-韩国KR-HY2
+      - 🇰🇷 76-韩国KR-HY2
+      - 🇰🇷 77-韩国KR-HY2
+      - 🇰🇷 78-韩国KR-HY2
+      - 🇰🇷 79-韩国KR-HY2
+      - 🇰🇷 80-韩国KR-HY2
+      - 🇰🇷 81-韩国KR-HY2
+      - 🇰🇷 82-韩国KR-HY2
+      - 🇰🇷 83-韩国KR-HY2
+      - 🇰🇷 84-韩国KR-HY2
+      - 🇰🇷 85-韩国KR-HY2
+  - name: 🎯 全球直连
+    type: select
+    proxies:
+      - DIRECT
+rules:
+  - IP-CIDR,129.146.160.80/32,DIRECT,no-resolve
+  - IP-CIDR,148.135.52.61/32,DIRECT,no-resolve
+  - IP-CIDR,148.135.56.101/32,DIRECT,no-resolve
+  - IP-CIDR,37.123.193.133/32,DIRECT,no-resolve
+  - IP-CIDR,111.119.203.69/32,DIRECT,no-resolve
+  - IP-CIDR,110.238.105.126/32,DIRECT,no-resolve
+  - IP-CIDR,166.108.206.148/32,DIRECT,no-resolve
+  - IP-CIDR,155.248.181.42/32,DIRECT,no-resolve
+  - IP-CIDR,176.126.114.184/32,DIRECT,no-resolve
+  - IP-CIDR,103.238.129.152/32,DIRECT,no-resolve
+  - IP-CIDR,45.66.217.124/32,DIRECT,no-resolve
+  - IP-CIDR,183.2.133.144/32,DIRECT,no-resolve
+  - IP-CIDR,103.103.245.13/32,DIRECT,no-resolve
+  - DOMAIN,github.moeyy.xyz,DIRECT
+  - DOMAIN,hk.xybhdy.top,DIRECT
+  - DOMAIN,hd1dc.com,DIRECT
+  - RULE-SET,LocalAreaNetwork,DIRECT
+  - RULE-SET,BanAD,REJECT
+  - RULE-SET,BanAdobe,REJECT
+  - RULE-SET,GoogleFCM,🚀 节点选择
+  - RULE-SET,SteamCN,DIRECT
+  - RULE-SET,Telegram,📲 Telegram
+  - RULE-SET,Microsoft,Ⓜ️ 微软服务
+  - RULE-SET,Apple,🍎 苹果服务
+  - RULE-SET,Telegram,🚀 节点选择
+  - RULE-SET,PikPak,📦 PikPak
+  - RULE-SET,OpenAI,🤖 OpenAI
+  - RULE-SET,Claude,🤖 OpenAI
+  - RULE-SET,Gemini,🤖 OpenAI
+  - RULE-SET,ProxyMedia,🌍 国外媒体
+  - RULE-SET,ProxyClassical,🚀 节点选择
+  - RULE-SET,ChinaCIDR,DIRECT
+  - RULE-SET,ChinaClassical,DIRECT
+  - GEOIP,CN,DIRECT
+  - MATCH,🐟 漏网之鱼
+rule-providers:
+  Apple:
+    behavior: classical
+    interval: 604800
+    path: ./rules/Apple.yaml
+    type: http
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Apple/Apple.yaml
+  Telegram:
+    behavior: classical
+    interval: 604800
+    path: ./rules/Telegram.yaml
+    type: http
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Telegram.yaml
+  BanAD:
+    behavior: domain
+    interval: 604800
+    path: ./rules/BanAD.yaml
+    type: http
+    url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt
+  BanAdobe:
+    behavior: classical
+    interval: 604800
+    path: ./rules/BanAdobe.yaml
+    type: http
+    url: https://raw.githubusercontent.com/ignaciocastro/a-dove-is-dumb/main/clash.yaml
+  ChinaCIDR:
+    behavior: ipcidr
+    interval: 604800
+    path: ./rules/CNCIDR.yaml
+    type: http
+    url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt
+  ChinaClassical:
+    behavior: domain
+    interval: 604800
+    path: ./rules/ChinaClassical.yaml
+    type: http
+    url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt
+  Claude:
+    behavior: classical
+    interval: 604800
+    path: ./rules/Claude.yaml
+    type: http
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Claude/Claude.yaml
+  Gemini:
+    behavior: classical
+    interval: 604800
+    path: ./rules/Gemini.yaml
+    type: http
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.yaml
+  GoogleFCM:
+    behavior: classical
+    interval: 604800
+    path: ./rules/GoogleFCM.yaml
+    type: http
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/GoogleFCM/GoogleFCM.yaml
+  LocalAreaNetwork:
+    behavior: classical
+    interval: 604800
+    path: ./rules/LocalAreaNetwork.yaml
+    type: http
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/LocalAreaNetwork.yaml
+  Microsoft:
+    behavior: classical
+    interval: 604800
+    path: ./rules/Microsoft.yaml
+    type: http
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Microsoft/Microsoft.yaml
+  OpenAI:
+    behavior: classical
+    interval: 604800
+    path: ./rules/OpenAI.yaml
+    type: http
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.yaml
+  PikPak:
+    behavior: classical
+    interval: 604800
+    path: ./rules/PikPak.yaml
+    type: http
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PikPak/PikPak.yaml
+  ProxyClassical:
+    behavior: domain
+    interval: 604800
+    path: ./rules/ProxyClassical.yaml
+    type: http
+    url: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt
+  ProxyMedia:
+    behavior: classical
+    interval: 604800
+    path: ./rules/ProxyMedia.yaml
+    type: http
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GlobalMedia/GlobalMedia_Classical.yaml
+  SteamCN:
+    behavior: classical
+    interval: 604800
+    path: ./rules/SteamCN.yaml
+    type: http
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/SteamCN/SteamCN.yaml
